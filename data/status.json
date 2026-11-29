@@ -1,20 +1,19 @@
 {
- "lastRun": "2026-11-28T08:57:22+00:00",
+ "lastRun": "2026-11-29T08:50:21+00:00",
  "boardsTotal": 156,
- "boardsOk": 153,
+ "boardsOk": 154,
  "boardsFailed": [
-  "American Express Global Business Travel",
   "Fractile",
   "Arthos"
  ],
- "jobsActive": 367,
- "newThisRun": 4,
+ "jobsActive": 368,
+ "newThisRun": 1,
  "notes": [
   "jobs.ac.uk: 1 results scanned",
   "cam.ac.uk: 73 vacancies scanned",
   "Adzuna: skipped (no API key set)",
   "Hacker News: 23 UK roles kept",
-  "Amazon: 52 scanned, 9 kept"
+  "Amazon: 51 scanned, 9 kept"
  ],
  "boards": [
   {
@@ -45,7 +44,7 @@
    "company": "American Express Global Business Travel",
    "ats": "workday",
    "slug": "travelhrportal|wd1|Jobs",
-   "status": "board not reachable {}"
+   "status": "ok: 160 jobs, 1 kept"
   },
   {
    "company": "Antare",
@@ -93,7 +92,7 @@
    "company": "Atlas",
    "ats": "ashby",
    "slug": "atlas",
-   "status": "ok: 8 jobs, 0 kept"
+   "status": "ok: 9 jobs, 0 kept"
   },
   {
    "company": "Augur",
@@ -201,7 +200,7 @@
    "company": "Dwelly",
    "ats": "greenhouse",
    "slug": "dwelly",
-   "status": "ok: 28 jobs, 1 kept"
+   "status": "ok: 27 jobs, 1 kept"
   },
   {
    "company": "DYAD",
@@ -213,7 +212,7 @@
    "company": "ElevenLabs",
    "ats": "ashby",
    "slug": "elevenlabs",
-   "status": "ok: 108 jobs, 4 kept"
+   "status": "ok: 109 jobs, 4 kept"
   },
   {
    "company": "Encord",
@@ -297,7 +296,7 @@
    "company": "Humanoid",
    "ats": "ashby",
    "slug": "humanoid",
-   "status": "ok: 88 jobs, 14 kept"
+   "status": "ok: 89 jobs, 14 kept"
   },
   {
    "company": "Improbable",
