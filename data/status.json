@@ -1,16 +1,17 @@
 {
- "lastRun": "2026-11-29T08:50:21+00:00",
+ "lastRun": "2026-11-30T09:56:01+00:00",
  "boardsTotal": 156,
- "boardsOk": 154,
+ "boardsOk": 153,
  "boardsFailed": [
   "Fractile",
+  "Zebra Technologies (London)",
   "Arthos"
  ],
- "jobsActive": 368,
+ "jobsActive": 369,
  "newThisRun": 1,
  "notes": [
   "jobs.ac.uk: 1 results scanned",
-  "cam.ac.uk: 73 vacancies scanned",
+  "cam.ac.uk: 68 vacancies scanned",
   "Adzuna: skipped (no API key set)",
   "Hacker News: 23 UK roles kept",
   "Amazon: 51 scanned, 9 kept"
@@ -44,7 +45,7 @@
    "company": "American Express Global Business Travel",
    "ats": "workday",
    "slug": "travelhrportal|wd1|Jobs",
-   "status": "ok: 160 jobs, 1 kept"
+   "status": "ok: 40 jobs, 1 kept"
   },
   {
    "company": "Antare",
@@ -56,7 +57,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "slug": "anthropic",
-   "status": "ok: 634 jobs, 12 kept"
+   "status": "ok: 633 jobs, 12 kept"
   },
   {
    "company": "Apollo Research",
@@ -80,7 +81,7 @@
    "company": "ARIA",
    "ats": "pinpoint",
    "slug": "aria",
-   "status": "ok: 6 jobs, 0 kept"
+   "status": "ok: 4 jobs, 0 kept"
   },
   {
    "company": "ASOS",
@@ -152,7 +153,7 @@
    "company": "Cohere",
    "ats": "ashby",
    "slug": "cohere",
-   "status": "ok: 121 jobs, 14 kept"
+   "status": "ok: 122 jobs, 14 kept"
   },
   {
    "company": "Condukt",
@@ -212,7 +213,7 @@
    "company": "ElevenLabs",
    "ats": "ashby",
    "slug": "elevenlabs",
-   "status": "ok: 109 jobs, 4 kept"
+   "status": "ok: 104 jobs, 4 kept"
   },
   {
    "company": "Encord",
@@ -236,13 +237,13 @@
    "company": "Flo Health",
    "ats": "greenhouse",
    "slug": "flohealth",
-   "status": "ok: 29 jobs, 2 kept"
+   "status": "ok: 30 jobs, 3 kept"
   },
   {
    "company": "FluidStack",
    "ats": "ashby",
    "slug": "fluidstack",
-   "status": "ok: 246 jobs, 0 kept"
+   "status": "ok: 243 jobs, 0 kept"
   },
   {
    "company": "Fractile",
@@ -344,7 +345,7 @@
    "company": "Kraken",
    "ats": "ashby",
    "slug": "krakentech",
-   "status": "ok: 70 jobs, 1 kept"
+   "status": "ok: 69 jobs, 1 kept"
   },
   {
    "company": "Latent Labs",
@@ -416,7 +417,7 @@
    "company": "Mistral AI",
    "ats": "ashby",
    "slug": "mistral.ai",
-   "status": "ok: 268 jobs, 27 kept"
+   "status": "ok: 269 jobs, 27 kept"
   },
   {
    "company": "Multiverse",
@@ -632,7 +633,7 @@
    "company": "Tem",
    "ats": "ashby",
    "slug": "tem",
-   "status": "ok: 21 jobs, 0 kept"
+   "status": "ok: 20 jobs, 0 kept"
   },
   {
    "company": "Theia Insights",
@@ -710,13 +711,13 @@
    "company": "Xantura",
    "ats": "pinpoint",
    "slug": "xantura",
-   "status": "ok: 8 jobs, 3 kept"
+   "status": "ok: 9 jobs, 3 kept"
   },
   {
    "company": "Zebra Technologies (London)",
    "ats": "workday",
    "slug": "zebra|wd501|Zebra_careers",
-   "status": "ok: 200 jobs, 1 kept"
+   "status": "board not reachable {}"
   },
   {
    "company": "44pixels",
@@ -782,7 +783,7 @@
    "company": "CMR Surgical",
    "ats": "page",
    "slug": "https://us.cmrsurgical.com/careers",
-   "status": "ok: 1 jobs, 0 kept"
+   "status": "ok: 0 jobs, 0 kept"
   },
   {
    "company": "Cooperative AI Foundation",
@@ -914,7 +915,7 @@
    "company": "Snap Inc. (London)",
    "ats": "page",
    "slug": "https://careers.snap.com/jobs?lang=en-US",
-   "status": "ok: 112 jobs, 15 kept"
+   "status": "ok: 113 jobs, 15 kept"
   },
   {
    "company": "Solvo.ai",
