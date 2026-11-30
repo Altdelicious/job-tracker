@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-11-23T16:55:37+00:00",
+ "ranAt": "2026-11-30T17:53:17+00:00",
  "results": [
   {
    "company": "Google DeepMind",
@@ -146,7 +146,7 @@
    "result": "platform (feed did not answer)",
    "ats": "teamtailor",
    "slug": "https://perceptic.com",
-   "via": "https://perceptic.com/careers",
+   "via": "https://perceptic.com/careers/",
    "jobs": null
   },
   {
@@ -255,12 +255,7 @@
    "company": "Arthos",
    "website": "https://arthos.ai/",
    "guessed": true,
-   "result": "page",
-   "ats": "page",
-   "slug": "https://arthos.ai/careers",
-   "via": "https://arthos.ai/careers",
-   "jobs": 0,
-   "ukJobs": 0
+   "result": "no careers page found"
   },
   {
    "company": "emteq labs",
@@ -422,8 +417,8 @@
    "ats": "page",
    "slug": "https://us.cmrsurgical.com/careers",
    "via": "https://us.cmrsurgical.com/careers",
-   "jobs": 3,
-   "ukJobs": 3
+   "jobs": 2,
+   "ukJobs": 2
   },
   {
    "company": "Automata",
@@ -513,11 +508,12 @@
    "company": "Kheiron Medical",
    "website": "https://kheironmed.com",
    "guessed": false,
-   "result": "page (feed did not answer)",
+   "result": "page",
    "ats": "page",
    "slug": "https://deephealth.com/careers/",
    "via": "https://deephealth.com/careers/",
-   "jobs": null
+   "jobs": 0,
+   "ukJobs": 0
   },
   {
    "company": "Huma",
@@ -625,9 +621,14 @@
   },
   {
    "company": "Solvo.ai",
-   "website": "https://solvoai.ai/",
+   "website": "https://www.solvo.ai/",
    "guessed": true,
-   "result": "no careers page found"
+   "result": "page",
+   "ats": "page",
+   "slug": "https://www.solvo.ai/careers",
+   "via": "https://www.solvo.ai/careers",
+   "jobs": 1,
+   "ukJobs": 1
   },
   {
    "company": "Perspectum",
@@ -643,8 +644,8 @@
    "ats": "page",
    "slug": "https://www.gresearch.com/vacancies/",
    "via": "https://www.gresearch.com/vacancies/",
-   "jobs": 59,
-   "ukJobs": 59
+   "jobs": 61,
+   "ukJobs": 61
   },
   {
    "company": "Snap Inc. (London)",
@@ -654,8 +655,8 @@
    "ats": "page",
    "slug": "https://careers.snap.com/jobs?lang=en-US",
    "via": "https://careers.snap.com/jobs?lang=en-US",
-   "jobs": 115,
-   "ukJobs": 115
+   "jobs": 114,
+   "ukJobs": 114
   },
   {
    "company": "Autodesk (London)",
