@@ -1,14 +1,14 @@
 {
- "lastRun": "2026-12-05T09:10:57+00:00",
+ "lastRun": "2026-12-06T08:56:25+00:00",
  "boardsTotal": 156,
  "boardsOk": 153,
  "boardsFailed": [
-  "American Express Global Business Travel",
   "Fractile",
+  "Zebra Technologies (London)",
   "Arthos"
  ],
- "jobsActive": 365,
- "newThisRun": 13,
+ "jobsActive": 364,
+ "newThisRun": 0,
  "notes": [
   "jobs.ac.uk: 323 results scanned",
   "cam.ac.uk: 75 vacancies scanned",
@@ -45,7 +45,7 @@
    "company": "American Express Global Business Travel",
    "ats": "workday",
    "slug": "travelhrportal|wd1|Jobs",
-   "status": "board not reachable {}"
+   "status": "ok: 20 jobs, 0 kept"
   },
   {
    "company": "Antare",
@@ -57,7 +57,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "slug": "anthropic",
-   "status": "ok: 668 jobs, 13 kept"
+   "status": "ok: 667 jobs, 13 kept"
   },
   {
    "company": "Apollo Research",
@@ -315,7 +315,7 @@
    "company": "Inherent",
    "ats": "ashby",
    "slug": "inherent",
-   "status": "ok: 6 jobs, 5 kept"
+   "status": "ok: 5 jobs, 5 kept"
   },
   {
    "company": "Isembard",
@@ -717,7 +717,7 @@
    "company": "Zebra Technologies (London)",
    "ats": "workday",
    "slug": "zebra|wd501|Zebra_careers",
-   "status": "ok: 80 jobs, 0 kept"
+   "status": "board not reachable {}"
   },
   {
    "company": "44pixels",
