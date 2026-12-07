@@ -1,17 +1,17 @@
 {
- "lastRun": "2026-12-06T08:56:25+00:00",
+ "lastRun": "2026-12-07T09:54:30+00:00",
  "boardsTotal": 156,
  "boardsOk": 153,
  "boardsFailed": [
+  "American Express Global Business Travel",
   "Fractile",
-  "Zebra Technologies (London)",
   "Arthos"
  ],
- "jobsActive": 364,
- "newThisRun": 0,
+ "jobsActive": 365,
+ "newThisRun": 1,
  "notes": [
-  "jobs.ac.uk: 323 results scanned",
-  "cam.ac.uk: 75 vacancies scanned",
+  "jobs.ac.uk: 315 results scanned",
+  "cam.ac.uk: 71 vacancies scanned",
   "Adzuna: skipped (no API key set)",
   "Hacker News: 14 UK roles kept",
   "Amazon: 50 scanned, 11 kept"
@@ -45,7 +45,7 @@
    "company": "American Express Global Business Travel",
    "ats": "workday",
    "slug": "travelhrportal|wd1|Jobs",
-   "status": "ok: 20 jobs, 0 kept"
+   "status": "board not reachable {}"
   },
   {
    "company": "Antare",
@@ -57,13 +57,13 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "slug": "anthropic",
-   "status": "ok: 667 jobs, 13 kept"
+   "status": "ok: 665 jobs, 13 kept"
   },
   {
    "company": "Apollo Research",
    "ats": "lever",
    "slug": "apolloresearch",
-   "status": "ok: 9 jobs, 3 kept"
+   "status": "ok: 10 jobs, 4 kept"
   },
   {
    "company": "Applied AGI",
@@ -153,13 +153,13 @@
    "company": "Cohere",
    "ats": "ashby",
    "slug": "cohere",
-   "status": "ok: 113 jobs, 14 kept"
+   "status": "ok: 112 jobs, 14 kept"
   },
   {
    "company": "Condukt",
    "ats": "ashby",
    "slug": "condukt",
-   "status": "ok: 13 jobs, 0 kept"
+   "status": "ok: 12 jobs, 0 kept"
   },
   {
    "company": "Coral",
@@ -207,13 +207,13 @@
    "company": "DYAD",
    "ats": "workable",
    "slug": "dyad-ai",
-   "status": "ok: 1 jobs, 0 kept"
+   "status": "ok: 0 jobs, 0 kept"
   },
   {
    "company": "ElevenLabs",
    "ats": "ashby",
    "slug": "elevenlabs",
-   "status": "ok: 95 jobs, 3 kept"
+   "status": "ok: 93 jobs, 3 kept"
   },
   {
    "company": "Encord",
@@ -345,7 +345,7 @@
    "company": "Kraken",
    "ats": "ashby",
    "slug": "krakentech",
-   "status": "ok: 71 jobs, 1 kept"
+   "status": "ok: 70 jobs, 1 kept"
   },
   {
    "company": "Latent Labs",
@@ -363,7 +363,7 @@
    "company": "Lighthouse",
    "ats": "greenhouse",
    "slug": "lighthouse",
-   "status": "ok: 30 jobs, 0 kept"
+   "status": "ok: 29 jobs, 0 kept"
   },
   {
    "company": "Lindus Health",
@@ -417,7 +417,7 @@
    "company": "Mistral AI",
    "ats": "ashby",
    "slug": "mistral.ai",
-   "status": "ok: 288 jobs, 28 kept"
+   "status": "ok: 287 jobs, 28 kept"
   },
   {
    "company": "Multiverse",
@@ -465,7 +465,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "slug": "openai",
-   "status": "ok: 884 jobs, 9 kept"
+   "status": "ok: 886 jobs, 9 kept"
   },
   {
    "company": "Orbital Industries",
@@ -495,7 +495,7 @@
    "company": "PhysicsX",
    "ats": "greenhouse",
    "slug": "physicsx",
-   "status": "ok: 45 jobs, 6 kept"
+   "status": "ok: 46 jobs, 7 kept"
   },
   {
    "company": "Plumerai",
@@ -681,7 +681,7 @@
    "company": "Ultralytics",
    "ats": "ashby",
    "slug": "ultralytics",
-   "status": "ok: 15 jobs, 1 kept"
+   "status": "ok: 16 jobs, 1 kept"
   },
   {
    "company": "Unitary",
@@ -699,7 +699,7 @@
    "company": "Via (London)",
    "ats": "greenhouse",
    "slug": "via",
-   "status": "ok: 179 jobs, 1 kept"
+   "status": "ok: 180 jobs, 1 kept"
   },
   {
    "company": "Wayve",
@@ -717,7 +717,7 @@
    "company": "Zebra Technologies (London)",
    "ats": "workday",
    "slug": "zebra|wd501|Zebra_careers",
-   "status": "board not reachable {}"
+   "status": "ok: 140 jobs, 0 kept"
   },
   {
    "company": "44pixels",
