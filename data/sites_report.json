@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-11-30T17:53:17+00:00",
+ "ranAt": "2026-12-07T18:03:46+00:00",
  "results": [
   {
    "company": "Google DeepMind",
@@ -588,8 +588,8 @@
    "ats": "page",
    "slug": "https://www.matsprogram.org/careers",
    "via": "https://www.matsprogram.org/careers",
-   "jobs": 4,
-   "ukJobs": 4
+   "jobs": 3,
+   "ukJobs": 3
   },
   {
    "company": "OmniBuds",
@@ -621,14 +621,9 @@
   },
   {
    "company": "Solvo.ai",
-   "website": "https://www.solvo.ai/",
+   "website": "https://solvoai.ai/",
    "guessed": true,
-   "result": "page",
-   "ats": "page",
-   "slug": "https://www.solvo.ai/careers",
-   "via": "https://www.solvo.ai/careers",
-   "jobs": 1,
-   "ukJobs": 1
+   "result": "no careers page found"
   },
   {
    "company": "Perspectum",
@@ -644,8 +639,8 @@
    "ats": "page",
    "slug": "https://www.gresearch.com/vacancies/",
    "via": "https://www.gresearch.com/vacancies/",
-   "jobs": 61,
-   "ukJobs": 61
+   "jobs": 59,
+   "ukJobs": 59
   },
   {
    "company": "Snap Inc. (London)",
@@ -655,8 +650,8 @@
    "ats": "page",
    "slug": "https://careers.snap.com/jobs?lang=en-US",
    "via": "https://careers.snap.com/jobs?lang=en-US",
-   "jobs": 114,
-   "ukJobs": 114
+   "jobs": 120,
+   "ukJobs": 120
   },
   {
    "company": "Autodesk (London)",
@@ -687,8 +682,8 @@
    "ats": "page",
    "slug": "https://www.cambridgeconsultants.com/careers/",
    "via": "https://www.cambridgeconsultants.com/careers/",
-   "jobs": 43,
-   "ukJobs": 43
+   "jobs": 44,
+   "ukJobs": 44
   },
   {
    "company": "The Alan Turing Institute",
