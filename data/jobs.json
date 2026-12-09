@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T11:54:20+00:00",
+ "generatedAt": "2026-12-09T12:53:25+00:00",
  "jobs": [
   {
    "id": "gh-anthropic-5445760008",
@@ -23,7 +23,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-16T05:55:08+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -48,7 +48,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-11-30T17:53:17+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -74,7 +74,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-11-07T07:15:32+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -100,7 +100,7 @@
    ],
    "source": "jobs.ac.uk",
    "firstSeen": "2026-12-02T22:47:47+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -125,7 +125,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-11-05T07:56:52+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -151,7 +151,7 @@
    ],
    "source": "jobs.ac.uk",
    "firstSeen": "2026-12-05T09:10:57+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -176,7 +176,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-12-05T09:10:57+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -201,7 +201,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -226,7 +226,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -252,7 +252,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -278,7 +278,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -303,7 +303,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -328,7 +328,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -354,7 +354,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -379,7 +379,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -403,7 +403,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -427,7 +427,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -451,7 +451,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -475,7 +475,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -500,7 +500,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-11-17T09:17:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -525,7 +525,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -550,7 +550,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -575,7 +575,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -600,7 +600,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -625,7 +625,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-12-07T18:03:46+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -650,7 +650,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -675,7 +675,7 @@
    ],
    "source": "lever",
    "firstSeen": "2026-10-31T07:03:21+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -700,7 +700,8 @@
    "source": "lever",
    "firstSeen": "2026-10-13T18:38:44+00:00",
    "lastSeen": "2026-12-08T11:54:20+00:00",
-   "active": true
+   "active": false,
+   "closedSeen": "2026-12-09T12:53:25+00:00"
   },
   {
    "id": "lv-apolloresearch-470d35f7-1ca",
@@ -724,7 +725,7 @@
    ],
    "source": "lever",
    "firstSeen": "2026-10-31T07:03:21+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -749,7 +750,7 @@
    ],
    "source": "lever",
    "firstSeen": "2026-12-08T11:54:20+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -800,7 +801,7 @@
    ],
    "source": "bamboohr",
    "firstSeen": "2026-10-13T22:54:59+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -824,7 +825,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -849,7 +850,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -874,7 +875,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -898,7 +899,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -922,7 +923,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -946,7 +947,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -970,7 +971,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-11-18T08:36:20+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -994,7 +995,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-11-19T08:51:51+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1018,7 +1019,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1042,7 +1043,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1067,7 +1068,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1091,7 +1092,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1118,7 +1119,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1145,7 +1146,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-14T10:21:23+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1168,7 +1169,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-12-02T22:47:47+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1191,7 +1192,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1214,7 +1215,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-20T06:06:40+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1237,7 +1238,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1262,7 +1263,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1286,7 +1287,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-11-03T07:58:21+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1309,7 +1310,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1333,7 +1334,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1355,7 +1356,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1379,7 +1380,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1403,7 +1404,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1427,7 +1428,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1451,7 +1452,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-22T06:09:50+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1473,7 +1474,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1497,7 +1498,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1521,7 +1522,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-23T06:05:13+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1545,7 +1546,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1569,7 +1570,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1593,7 +1594,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1617,7 +1618,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-11-14T07:38:34+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1639,7 +1640,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1663,7 +1664,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1687,7 +1688,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1711,7 +1712,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1735,7 +1736,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1759,7 +1760,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1783,7 +1784,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1807,7 +1808,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1831,7 +1832,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1855,7 +1856,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1879,7 +1880,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1903,7 +1904,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1927,7 +1928,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -1951,34 +1952,8 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
-  },
-  {
-   "id": "hn-49966427-machinelearningengin",
-   "company": "G-Research",
-   "companyType": "lab",
-   "title": "Machine Learning Engineer: https://www.gresearch.com/vacancies/machine-learning-engineer-2/",
-   "location": "London, UK",
-   "cities": [
-    "london"
-   ],
-   "url": "https://news.ycombinator.com/item?id=49966427",
-   "posted": "2026-10-05",
-   "closes": null,
-   "salary": null,
-   "score": 4,
-   "why": "Core research or ML engineering role; employer close to your interests. Posted in HN \"Ask HN: Who is hiring? (October 2026)\".",
-   "level": "mid",
-   "tags": [
-    "research",
-    "engineering"
-   ],
-   "source": "hackernews",
-   "firstSeen": "2026-10-13T22:54:59+00:00",
-   "lastSeen": "2026-11-30T17:53:17+00:00",
-   "active": false,
-   "closedSeen": "2026-12-01T17:30:38+00:00"
   },
   {
    "id": "pg-wwwgresearchcomvacancies-acanciesresearchengineer",
@@ -2002,7 +1977,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2026,7 +2001,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-12-05T09:10:57+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2051,7 +2026,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2076,7 +2051,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-11-07T07:15:32+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2101,7 +2076,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-11-07T07:15:32+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2125,7 +2100,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2149,7 +2124,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2174,7 +2149,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2199,34 +2174,8 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
-  },
-  {
-   "id": "ashby-humanoid-d3d10352-9d7",
-   "company": "Humanoid",
-   "companyType": "startup",
-   "title": "Robotics Engineer (Night Shift)",
-   "location": "UK, London; United Kingdom",
-   "cities": [
-    "london"
-   ],
-   "url": "https://jobs.ashbyhq.com/humanoid/d3d10352-9d7d-4dd5-9a16-685429762ebd",
-   "posted": "2026-11-03",
-   "closes": null,
-   "salary": null,
-   "score": 4,
-   "why": "Matches your autonomy and robotics background; employer close to your interests.",
-   "level": "mid",
-   "tags": [
-    "engineering",
-    "autonomy"
-   ],
-   "source": "ashby",
-   "firstSeen": "2026-11-04T07:32:14+00:00",
-   "lastSeen": "2026-11-30T17:53:17+00:00",
-   "active": false,
-   "closedSeen": "2026-12-01T17:30:38+00:00"
   },
   {
    "id": "ashby-humanoid-dd47ff4b-d5d",
@@ -2249,7 +2198,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2274,7 +2223,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2299,7 +2248,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2349,7 +2298,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-12-05T09:10:57+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2373,7 +2322,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-20T06:06:40+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2398,7 +2347,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2422,7 +2371,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-20T06:06:40+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2447,7 +2396,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2473,7 +2422,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2498,7 +2447,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2522,7 +2471,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2547,7 +2496,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-24T05:58:47+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2571,7 +2520,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2595,7 +2544,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2619,7 +2568,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2644,7 +2593,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2669,7 +2618,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2694,7 +2643,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2716,7 +2665,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2740,7 +2689,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2764,7 +2713,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2790,7 +2739,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-11-13T08:06:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2814,7 +2763,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2838,7 +2787,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2864,7 +2813,31 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
+   "active": true
+  },
+  {
+   "id": "ashby-mistral.ai-f20d30c4-28b",
+   "company": "Mistral AI",
+   "companyType": "lab",
+   "title": "AI Scientist, Safety - Paris/London",
+   "location": "Paris; London; France",
+   "cities": [
+    "london"
+   ],
+   "url": "https://jobs.ashbyhq.com/mistral.ai/f20d30c4-28bd-445c-bd43-b9ddb65cbb24",
+   "posted": "2026-12-09",
+   "closes": null,
+   "salary": null,
+   "score": 4,
+   "why": "Core research or ML engineering role; employer close to your interests.",
+   "level": "mid",
+   "tags": [
+    "research"
+   ],
+   "source": "ashby",
+   "firstSeen": "2026-12-09T12:53:25+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2888,7 +2861,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-12-01T17:30:38+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2912,7 +2885,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -2936,58 +2909,8 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
-  },
-  {
-   "id": "ashby-mistral.ai-4c57adc5-5be",
-   "company": "Mistral AI",
-   "companyType": "lab",
-   "title": "Applied AI, Forward Deployed Machine Learning Engineer - London",
-   "location": "London; United Kingdom",
-   "cities": [
-    "london"
-   ],
-   "url": "https://jobs.ashbyhq.com/mistral.ai/4c57adc5-5beb-49d2-9202-1db0807b9cb7",
-   "posted": "2026-10-09",
-   "closes": null,
-   "salary": null,
-   "score": 4,
-   "why": "Core research or ML engineering role; employer close to your interests.",
-   "level": "mid",
-   "tags": [
-    "engineering"
-   ],
-   "source": "ashby",
-   "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-11-30T17:53:17+00:00",
-   "active": false,
-   "closedSeen": "2026-12-01T17:30:38+00:00"
-  },
-  {
-   "id": "ashby-mistral.ai-dacccac8-160",
-   "company": "Mistral AI",
-   "companyType": "lab",
-   "title": "Applied AI, Technical Lead, Forward Deployed AI Engineer - London",
-   "location": "London; United Kingdom",
-   "cities": [
-    "london"
-   ],
-   "url": "https://jobs.ashbyhq.com/mistral.ai/dacccac8-1603-4d10-85d4-cde19389807e",
-   "posted": "2026-10-09",
-   "closes": null,
-   "salary": null,
-   "score": 4,
-   "why": "Core research or ML engineering role; employer close to your interests.",
-   "level": "senior",
-   "tags": [
-    "engineering"
-   ],
-   "source": "ashby",
-   "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-11-30T17:53:17+00:00",
-   "active": false,
-   "closedSeen": "2026-12-01T17:30:38+00:00"
   },
   {
    "id": "ashby-mistral.ai-1fbe19e3-366",
@@ -3011,7 +2934,8 @@
    "source": "ashby",
    "firstSeen": "2026-10-20T06:06:40+00:00",
    "lastSeen": "2026-12-08T11:54:20+00:00",
-   "active": true
+   "active": false,
+   "closedSeen": "2026-12-09T12:53:25+00:00"
   },
   {
    "id": "ashby-mistral.ai-d722e1e1-dcc",
@@ -3034,7 +2958,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-21T06:06:29+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3058,7 +2982,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-12-05T09:10:57+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3082,7 +3006,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-11-05T07:56:52+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3106,7 +3030,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-11-05T07:56:52+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3130,7 +3054,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3155,7 +3079,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3180,7 +3104,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3205,7 +3129,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3230,7 +3154,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-21T06:06:29+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3255,7 +3179,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3280,7 +3204,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-16T22:18:00+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3305,7 +3229,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-16T22:18:00+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3330,7 +3254,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3354,7 +3278,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-12-01T17:30:38+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3404,7 +3328,8 @@
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
    "lastSeen": "2026-12-08T11:54:20+00:00",
-   "active": true
+   "active": false,
+   "closedSeen": "2026-12-09T12:53:25+00:00"
   },
   {
    "id": "ashby-openai-7be58f3a-600",
@@ -3427,7 +3352,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-11-04T07:32:14+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3452,7 +3377,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-29T07:11:23+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3477,7 +3402,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-29T07:11:23+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3501,7 +3426,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-11-14T07:38:34+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3525,7 +3450,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-11-06T07:58:26+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3549,7 +3474,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-12-07T09:54:30+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3573,7 +3498,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-11-18T08:36:20+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3597,7 +3522,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3621,7 +3546,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-11-13T08:06:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3646,7 +3571,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3670,7 +3595,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3694,7 +3619,7 @@
    ],
    "source": "jobs.ac.uk",
    "firstSeen": "2026-12-01T17:30:38+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3719,7 +3644,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T19:25:40+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3744,7 +3669,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T19:25:40+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3769,7 +3694,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-12-07T18:03:46+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3795,7 +3720,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T19:25:40+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3820,7 +3745,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3844,7 +3769,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3869,7 +3794,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3893,7 +3818,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3917,7 +3842,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3967,7 +3892,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -3991,7 +3916,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -4015,7 +3940,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-12-01T17:30:38+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -4040,7 +3965,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -4064,7 +3989,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -4088,7 +4013,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -4112,7 +4037,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -4162,7 +4087,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-14T12:55:49+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -4186,7 +4111,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-11-21T08:20:03+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -4210,7 +4135,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-11-06T07:58:26+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -4285,7 +4210,7 @@
    ],
    "source": "cam.ac.uk",
    "firstSeen": "2026-12-07T18:03:46+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -4310,7 +4235,8 @@
    "source": "jobs.ac.uk",
    "firstSeen": "2026-12-01T17:30:38+00:00",
    "lastSeen": "2026-12-08T11:54:20+00:00",
-   "active": true
+   "active": false,
+   "closedSeen": "2026-12-09T12:53:25+00:00"
   },
   {
    "id": "ashby-wayve-5d3baafc-4af",
@@ -4334,7 +4260,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -4358,7 +4284,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -4382,7 +4308,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-16T22:18:00+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -4406,34 +4332,8 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
-  },
-  {
-   "id": "ashby-wayve-88d59a4c-d68",
-   "company": "Wayve",
-   "companyType": "startup",
-   "title": "Software Engineer - Drive-by-Wire, Robot Software",
-   "location": "London, United Kingdom; United Kingdom",
-   "cities": [
-    "london"
-   ],
-   "url": "https://jobs.ashbyhq.com/wayve/88d59a4c-d681-46da-b663-41b2ccceffa8",
-   "posted": "2026-10-13",
-   "closes": null,
-   "salary": null,
-   "score": 4,
-   "why": "Matches your autonomy and robotics background; employer close to your interests.",
-   "level": "mid",
-   "tags": [
-    "engineering",
-    "autonomy"
-   ],
-   "source": "ashby",
-   "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-11-30T17:53:17+00:00",
-   "active": false,
-   "closedSeen": "2026-12-01T17:30:38+00:00"
   },
   {
    "id": "ashby-wayve-e457992b-17a",
@@ -4456,7 +4356,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -4480,7 +4380,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -4529,7 +4429,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:41:35+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -4578,7 +4478,7 @@
    ],
    "source": "smartrecruiters",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -4627,7 +4527,7 @@
    ],
    "source": "smartrecruiters",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -4651,7 +4551,7 @@
    ],
    "source": "smartrecruiters",
    "firstSeen": "2026-11-30T17:53:17+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -4675,7 +4575,7 @@
    ],
    "source": "smartrecruiters",
    "firstSeen": "2026-12-05T09:10:57+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -4699,7 +4599,7 @@
    ],
    "source": "smartrecruiters",
    "firstSeen": "2026-12-01T17:30:38+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -4748,7 +4648,7 @@
    ],
    "source": "smartrecruiters",
    "firstSeen": "2026-12-05T09:10:57+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -4797,7 +4697,7 @@
    ],
    "source": "smartrecruiters",
    "firstSeen": "2026-12-05T09:10:57+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -4821,7 +4721,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-11-23T16:55:37+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -4845,7 +4745,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-11-23T16:55:37+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -4869,7 +4769,7 @@
    ],
    "source": "amazon",
    "firstSeen": "2026-11-12T08:24:06+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -4894,7 +4794,7 @@
    ],
    "source": "amazon",
    "firstSeen": "2026-12-07T18:03:46+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -4916,7 +4816,7 @@
    ],
    "source": "amazon",
    "firstSeen": "2026-12-01T17:30:38+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -4938,7 +4838,7 @@
    ],
    "source": "amazon",
    "firstSeen": "2026-11-23T16:55:37+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -4960,7 +4860,7 @@
    "tags": [],
    "source": "greenhouse",
    "firstSeen": "2026-12-07T18:03:46+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -4982,7 +4882,29 @@
    "tags": [],
    "source": "greenhouse",
    "firstSeen": "2026-12-05T09:10:57+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
+   "active": true
+  },
+  {
+   "id": "gh-anthropic-5390765008",
+   "company": "Anthropic",
+   "companyType": "lab",
+   "title": "Applied AI Architect, Industries",
+   "location": "London, UK",
+   "cities": [
+    "london"
+   ],
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390765008",
+   "posted": "2026-08-19",
+   "closes": null,
+   "salary": null,
+   "score": 3,
+   "why": "Employer close to your interests.",
+   "level": "mid",
+   "tags": [],
+   "source": "greenhouse",
+   "firstSeen": "2026-12-09T12:53:25+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5004,7 +4926,7 @@
    "tags": [],
    "source": "greenhouse",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5028,7 +4950,7 @@
    ],
    "source": "lever",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5053,7 +4975,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5078,7 +5000,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5103,32 +5025,8 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
-  },
-  {
-   "id": "hn-49963332-aiengineeragenticsys",
-   "company": "Axmed",
-   "companyType": "startup",
-   "title": "AI Engineer (Agentic Systems)",
-   "location": "REMOTE (preferred CET ±2: Spain, UK, Poland, Romania)",
-   "cities": [],
-   "url": "https://news.ycombinator.com/item?id=49963332",
-   "posted": "2026-10-05",
-   "closes": null,
-   "salary": null,
-   "score": 3,
-   "why": "Core research or ML engineering role. Posted in HN \"Ask HN: Who is hiring? (October 2026)\".",
-   "level": "mid",
-   "tags": [
-    "engineering",
-    "llm"
-   ],
-   "source": "hackernews",
-   "firstSeen": "2026-10-13T22:54:59+00:00",
-   "lastSeen": "2026-11-30T17:53:17+00:00",
-   "active": false,
-   "closedSeen": "2026-12-01T17:30:38+00:00"
   },
   {
    "id": "ashby-callosum-35a8cced-2c2",
@@ -5151,7 +5049,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5175,7 +5073,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-11-24T11:02:29+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5199,7 +5097,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5223,7 +5121,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-11-22T08:03:54+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5247,7 +5145,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-11-14T07:38:34+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5271,7 +5169,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5295,7 +5193,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5319,7 +5217,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5343,7 +5241,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5367,7 +5265,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-12-08T11:54:20+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5391,7 +5289,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-12-08T11:54:20+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5415,7 +5313,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-11-14T07:38:34+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5440,7 +5338,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5464,7 +5362,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5488,7 +5386,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5513,7 +5411,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5537,7 +5435,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-28T06:53:53+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5561,7 +5459,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-14T12:55:49+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5587,7 +5485,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5613,7 +5511,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5637,7 +5535,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-11-07T07:15:32+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5685,7 +5583,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5710,7 +5608,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-11-28T08:57:22+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5735,7 +5633,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-12-05T09:10:57+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5758,7 +5656,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5783,7 +5681,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-11-07T07:15:32+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5808,7 +5706,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-12-01T17:30:38+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5833,7 +5731,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5858,7 +5756,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-22T06:09:50+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5883,7 +5781,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-31T07:03:21+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5934,7 +5832,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-11-28T08:57:22+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5959,7 +5857,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -5984,7 +5882,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-31T07:03:21+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6008,7 +5906,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6032,7 +5930,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6081,7 +5979,7 @@
    ],
    "source": "workable",
    "firstSeen": "2026-10-13T18:41:35+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6105,34 +6003,8 @@
    ],
    "source": "workable",
    "firstSeen": "2026-11-05T07:56:52+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
-  },
-  {
-   "id": "wk-fuseenergy-A4CD3869D9",
-   "company": "Fuse Energy",
-   "companyType": "startup",
-   "title": "Robotics Engineer",
-   "location": "London, England, United Kingdom; London, United Kingdom",
-   "cities": [
-    "london"
-   ],
-   "url": "https://apply.workable.com/j/A4CD3869D9",
-   "posted": "2026-06-10",
-   "closes": null,
-   "salary": null,
-   "score": 3,
-   "why": "Matches your autonomy and robotics background.",
-   "level": "mid",
-   "tags": [
-    "engineering",
-    "autonomy"
-   ],
-   "source": "workable",
-   "firstSeen": "2026-10-13T18:41:35+00:00",
-   "lastSeen": "2026-11-30T09:56:01+00:00",
-   "active": false,
-   "closedSeen": "2026-12-01T17:30:38+00:00"
   },
   {
    "id": "hn-50734886-researchscientist",
@@ -6155,7 +6027,7 @@
    ],
    "source": "hackernews",
    "firstSeen": "2026-12-02T22:47:47+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6179,7 +6051,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6203,7 +6075,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6227,7 +6099,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6252,35 +6124,8 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
-  },
-  {
-   "id": "hn-49966427-nlpperformanceengine",
-   "company": "G-Research",
-   "companyType": "lab",
-   "title": "NLP Performance Engineer: https://www.gresearch.com/vacancies/nlp-performance-engineer/",
-   "location": "London, UK",
-   "cities": [
-    "london"
-   ],
-   "url": "https://news.ycombinator.com/item?id=49966427",
-   "posted": "2026-10-05",
-   "closes": null,
-   "salary": null,
-   "score": 3,
-   "why": "Employer close to your interests. Posted in HN \"Ask HN: Who is hiring? (October 2026)\".",
-   "level": "mid",
-   "tags": [
-    "research",
-    "engineering",
-    "llm"
-   ],
-   "source": "hackernews",
-   "firstSeen": "2026-10-13T22:54:59+00:00",
-   "lastSeen": "2026-11-30T17:53:17+00:00",
-   "active": false,
-   "closedSeen": "2026-12-01T17:30:38+00:00"
   },
   {
    "id": "pg-wwwgresearchcomvacancies-uageprocessingresearcher",
@@ -6304,7 +6149,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6329,7 +6174,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6354,7 +6199,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6379,7 +6224,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6403,7 +6248,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6428,7 +6273,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6452,7 +6297,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6476,7 +6321,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6498,7 +6343,7 @@
    "tags": [],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6522,7 +6367,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6547,7 +6392,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6571,7 +6416,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6595,7 +6440,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6619,7 +6464,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-15T10:07:10+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6643,7 +6488,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6667,7 +6512,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6691,7 +6536,7 @@
    ],
    "source": "hackernews",
    "firstSeen": "2026-11-04T07:32:14+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6715,7 +6560,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6739,7 +6584,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6763,7 +6608,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6787,7 +6632,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6811,7 +6656,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6836,7 +6681,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-11-02T14:47:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6861,7 +6706,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-11-02T14:47:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6885,7 +6730,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6910,7 +6755,7 @@
    ],
    "source": "hackernews",
    "firstSeen": "2026-11-03T07:58:21+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6934,7 +6779,7 @@
    ],
    "source": "workable",
    "firstSeen": "2026-10-13T19:25:40+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -6959,31 +6804,8 @@
    ],
    "source": "workable",
    "firstSeen": "2026-10-13T19:25:40+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
-  },
-  {
-   "id": "hn-49995549-aiengineer",
-   "company": "Mastra",
-   "companyType": "startup",
-   "title": "AI Engineer",
-   "location": "REMOTE (AMER or EMEA time zones)",
-   "cities": [],
-   "url": "https://news.ycombinator.com/item?id=49995549",
-   "posted": "2026-10-07",
-   "closes": null,
-   "salary": null,
-   "score": 3,
-   "why": "Core research or ML engineering role. Posted in HN \"Ask HN: Who is hiring? (October 2026)\".",
-   "level": "mid",
-   "tags": [
-    "engineering"
-   ],
-   "source": "hackernews",
-   "firstSeen": "2026-10-13T22:54:59+00:00",
-   "lastSeen": "2026-11-30T17:53:17+00:00",
-   "active": false,
-   "closedSeen": "2026-12-01T17:30:38+00:00"
   },
   {
    "id": "hn-50717119-aiengineer",
@@ -7004,33 +6826,8 @@
    ],
    "source": "hackernews",
    "firstSeen": "2026-12-01T17:30:38+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
-  },
-  {
-   "id": "hn-49930470-aiengineer",
-   "company": "Metcor",
-   "companyType": "startup",
-   "title": "AI Engineer",
-   "location": "London, UK",
-   "cities": [
-    "london"
-   ],
-   "url": "https://news.ycombinator.com/item?id=49930470",
-   "posted": "2026-10-02",
-   "closes": null,
-   "salary": null,
-   "score": 3,
-   "why": "Core research or ML engineering role. Posted in HN \"Ask HN: Who is hiring? (October 2026)\".",
-   "level": "mid",
-   "tags": [
-    "engineering"
-   ],
-   "source": "hackernews",
-   "firstSeen": "2026-10-13T22:54:59+00:00",
-   "lastSeen": "2026-11-30T17:53:17+00:00",
-   "active": false,
-   "closedSeen": "2026-12-01T17:30:38+00:00"
   },
   {
    "id": "ashby-mimica-157112c3-9fb",
@@ -7054,7 +6851,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-23T06:05:13+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7078,7 +6875,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-11-07T07:15:32+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7104,7 +6901,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-12-08T11:54:20+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7128,7 +6925,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-12-08T11:54:20+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7152,7 +6949,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-11-26T09:38:14+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7176,7 +6973,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7200,7 +6997,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-11-23T16:55:37+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7224,7 +7021,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7246,7 +7043,7 @@
    "tags": [],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7268,7 +7065,7 @@
    "tags": [],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7290,7 +7087,7 @@
    "tags": [],
    "source": "ashby",
    "firstSeen": "2026-10-26T06:21:20+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7312,7 +7109,7 @@
    "tags": [],
    "source": "ashby",
    "firstSeen": "2026-10-31T07:03:21+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7336,7 +7133,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7360,7 +7157,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7384,31 +7181,8 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
-  },
-  {
-   "id": "hn-49980976-machinelearningengin",
-   "company": "Oscilar.com",
-   "companyType": "startup",
-   "title": "Machine Learning Engineer (US/Canada)",
-   "location": "REMOTE (US/Canada/Brazil/Poland/UK/India)",
-   "cities": [],
-   "url": "https://news.ycombinator.com/item?id=49980976",
-   "posted": "2026-10-06",
-   "closes": null,
-   "salary": null,
-   "score": 3,
-   "why": "Core research or ML engineering role. Posted in HN \"Ask HN: Who is hiring? (October 2026)\".",
-   "level": "mid",
-   "tags": [
-    "engineering"
-   ],
-   "source": "hackernews",
-   "firstSeen": "2026-10-13T22:54:59+00:00",
-   "lastSeen": "2026-11-30T17:53:17+00:00",
-   "active": false,
-   "closedSeen": "2026-12-01T17:30:38+00:00"
   },
   {
    "id": "gh-polyai-5032627101",
@@ -7430,7 +7204,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-11-11T07:46:49+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7454,7 +7228,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-11-17T09:17:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7479,7 +7253,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T19:25:40+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7504,7 +7278,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-26T11:56:40+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7529,7 +7303,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-26T11:56:40+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7553,7 +7327,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-26T11:56:40+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7578,7 +7352,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-12-01T17:30:38+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7603,7 +7377,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7627,7 +7401,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-11-21T08:20:03+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7672,7 +7446,7 @@
    "tags": [],
    "source": "ashby",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7694,7 +7468,7 @@
    "tags": [],
    "source": "ashby",
    "firstSeen": "2026-12-05T09:10:57+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7718,7 +7492,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7742,7 +7516,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7766,7 +7540,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7792,7 +7566,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7817,7 +7591,7 @@
    ],
    "source": "personio",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7842,7 +7616,8 @@
    "source": "greenhouse",
    "firstSeen": "2026-11-12T08:24:06+00:00",
    "lastSeen": "2026-12-08T11:54:20+00:00",
-   "active": true
+   "active": false,
+   "closedSeen": "2026-12-09T12:53:25+00:00"
   },
   {
    "id": "hn-50734772-aimlengineers",
@@ -7865,7 +7640,7 @@
    ],
    "source": "hackernews",
    "firstSeen": "2026-12-02T22:47:47+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7889,7 +7664,31 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-12-08T11:54:20+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
+   "active": true
+  },
+  {
+   "id": "ashby-wayve-05c6e89d-7e3",
+   "company": "Wayve",
+   "companyType": "startup",
+   "title": "Research Scientist Intern - Reward Models & Reinforcement Learning",
+   "location": "London, United Kingdom; United Kingdom",
+   "cities": [
+    "london"
+   ],
+   "url": "https://jobs.ashbyhq.com/wayve/05c6e89d-7e3f-4674-a0ba-ba3e151441fc",
+   "posted": "2026-10-15",
+   "closes": null,
+   "salary": null,
+   "score": 3,
+   "why": "Core research or ML engineering role; internship; employer close to your interests.",
+   "level": "early",
+   "tags": [
+    "research"
+   ],
+   "source": "ashby",
+   "firstSeen": "2026-12-09T12:53:25+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7940,7 +7739,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7964,7 +7763,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -7989,7 +7788,8 @@
    "source": "pinpoint",
    "firstSeen": "2026-10-29T19:23:01+00:00",
    "lastSeen": "2026-12-08T11:54:20+00:00",
-   "active": true
+   "active": false,
+   "closedSeen": "2026-12-09T12:53:25+00:00"
   },
   {
    "id": "pp-xantura-611687",
@@ -8012,7 +7812,7 @@
    ],
    "source": "pinpoint",
    "firstSeen": "2026-11-02T14:47:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -8061,7 +7861,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-11-28T08:57:22+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -8085,7 +7885,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:41:35+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -8132,7 +7932,7 @@
    ],
    "source": "hackernews",
    "firstSeen": "2026-11-07T07:15:32+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -8154,7 +7954,7 @@
    "tags": [],
    "source": "smartrecruiters",
    "firstSeen": "2026-11-25T09:54:32+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -8179,7 +7979,7 @@
    ],
    "source": "smartrecruiters",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -8202,7 +8002,8 @@
    "source": "amazon",
    "firstSeen": "2026-11-04T07:32:14+00:00",
    "lastSeen": "2026-12-08T11:54:20+00:00",
-   "active": true
+   "active": false,
+   "closedSeen": "2026-12-09T12:53:25+00:00"
   },
   {
    "id": "amzn-10451596",
@@ -8226,7 +8027,7 @@
    ],
    "source": "amazon",
    "firstSeen": "2026-10-27T06:21:53+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -8251,7 +8052,7 @@
    ],
    "source": "amazon",
    "firstSeen": "2026-12-01T17:30:38+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -8273,7 +8074,7 @@
    "tags": [],
    "source": "amazon",
    "firstSeen": "2026-11-23T16:55:37+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -8295,7 +8096,7 @@
    "tags": [],
    "source": "amazon",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -8317,7 +8118,7 @@
    "tags": [],
    "source": "amazon",
    "firstSeen": "2026-10-29T07:11:23+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -8339,29 +8140,8 @@
    "tags": [],
    "source": "amazon",
    "firstSeen": "2026-11-25T09:54:32+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
-  },
-  {
-   "id": "hn-49961551-httpsassumeaicom",
-   "company": "AssumeAI",
-   "companyType": "startup",
-   "title": "https://assume-ai.com",
-   "location": "REMOTE (UK)",
-   "cities": [],
-   "url": "https://news.ycombinator.com/item?id=49961551",
-   "posted": "2026-10-05",
-   "closes": null,
-   "salary": null,
-   "score": 2,
-   "why": "Relevant ML or data role. Posted in HN \"Ask HN: Who is hiring? (October 2026)\".",
-   "level": "mid",
-   "tags": [],
-   "source": "hackernews",
-   "firstSeen": "2026-10-13T22:54:59+00:00",
-   "lastSeen": "2026-11-30T17:53:17+00:00",
-   "active": false,
-   "closedSeen": "2026-12-01T17:30:38+00:00"
   },
   {
    "id": "ashby-augur-541d984a-267",
@@ -8384,7 +8164,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -8408,7 +8188,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -8432,7 +8212,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-11-03T07:58:21+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -8456,7 +8236,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -8481,7 +8261,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -8505,31 +8285,8 @@
    ],
    "source": "page",
    "firstSeen": "2026-11-19T08:51:51+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
-  },
-  {
-   "id": "hn-49922769-seniorproductenginee",
-   "company": "Checkly",
-   "companyType": "startup",
-   "title": "Senior Product Engineer (DevTools & AI reliability) - remote",
-   "location": "REMOTE (Europe / US Eastern)",
-   "cities": [],
-   "url": "https://news.ycombinator.com/item?id=49922769",
-   "posted": "2026-10-01",
-   "closes": null,
-   "salary": null,
-   "score": 2,
-   "why": "Relevant ML or data role. Posted in HN \"Ask HN: Who is hiring? (October 2026)\".",
-   "level": "senior",
-   "tags": [
-    "engineering"
-   ],
-   "source": "hackernews",
-   "firstSeen": "2026-10-13T22:54:59+00:00",
-   "lastSeen": "2026-11-30T17:53:17+00:00",
-   "active": false,
-   "closedSeen": "2026-12-01T17:30:38+00:00"
   },
   {
    "id": "ashby-circuithub-52a918be-07d",
@@ -8553,7 +8310,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -8596,7 +8353,7 @@
    ],
    "source": "hackernews",
    "firstSeen": "2026-12-02T22:47:47+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -8618,7 +8375,7 @@
    ],
    "source": "hackernews",
    "firstSeen": "2026-11-03T07:58:21+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -8642,7 +8399,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-23T06:05:13+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -8666,31 +8423,8 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-11-30T09:56:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
-  },
-  {
-   "id": "hn-49991656-ai",
-   "company": "Flowstate",
-   "companyType": "startup",
-   "title": "AI",
-   "location": "Flowstate (London, UK)",
-   "cities": [
-    "london"
-   ],
-   "url": "https://news.ycombinator.com/item?id=49991656",
-   "posted": "2026-10-07",
-   "closes": null,
-   "salary": null,
-   "score": 2,
-   "why": "Relevant ML or data role. Posted in HN \"Ask HN: Who is hiring? (October 2026)\".",
-   "level": "mid",
-   "tags": [],
-   "source": "hackernews",
-   "firstSeen": "2026-10-13T22:54:59+00:00",
-   "lastSeen": "2026-11-30T17:53:17+00:00",
-   "active": false,
-   "closedSeen": "2026-12-01T17:30:38+00:00"
   },
   {
    "id": "gh-fractile-4700917101",
@@ -8738,7 +8472,7 @@
    ],
    "source": "workable",
    "firstSeen": "2026-10-13T18:41:35+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -8760,7 +8494,7 @@
    "tags": [],
    "source": "workable",
    "firstSeen": "2026-10-13T18:41:35+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -8785,7 +8519,7 @@
    ],
    "source": "workable",
    "firstSeen": "2026-10-13T18:41:35+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -8809,7 +8543,7 @@
    ],
    "source": "hackernews",
    "firstSeen": "2026-12-02T22:47:47+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -8833,7 +8567,7 @@
    ],
    "source": "hackernews",
    "firstSeen": "2026-11-03T07:58:21+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -8857,7 +8591,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -8881,7 +8615,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -8905,7 +8639,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -8929,7 +8663,7 @@
    ],
    "source": "workable",
    "firstSeen": "2026-11-14T07:38:34+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -8958,31 +8692,6 @@
    "closedSeen": "2026-12-08T11:54:20+00:00"
   },
   {
-   "id": "hn-49945738-seniorsoftwareengine",
-   "company": "Kraken Tech",
-   "companyType": "startup",
-   "title": "Senior Software Engineer - AI Foundations",
-   "location": "London, Paris, Berlin, Tokyo, New York, Remote",
-   "cities": [
-    "london"
-   ],
-   "url": "https://news.ycombinator.com/item?id=49945738",
-   "posted": "2026-10-03",
-   "closes": null,
-   "salary": null,
-   "score": 2,
-   "why": "Relevant ML or data role. Posted in HN \"Ask HN: Who is hiring? (October 2026)\".",
-   "level": "senior",
-   "tags": [
-    "engineering"
-   ],
-   "source": "hackernews",
-   "firstSeen": "2026-10-13T22:54:59+00:00",
-   "lastSeen": "2026-11-30T17:53:17+00:00",
-   "active": false,
-   "closedSeen": "2026-12-01T17:30:38+00:00"
-  },
-  {
    "id": "hn-50743008-mleng",
    "company": "Literal Labs",
    "companyType": "startup",
@@ -8999,7 +8708,7 @@
    "tags": [],
    "source": "hackernews",
    "firstSeen": "2026-12-05T09:10:57+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -9021,55 +8730,8 @@
    ],
    "source": "hackernews",
    "firstSeen": "2026-12-05T09:10:57+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
-  },
-  {
-   "id": "hn-49931740-datascientist",
-   "company": "Lokker.com",
-   "companyType": "startup",
-   "title": "Data Scientist",
-   "location": "REMOTE: North America / Europe, UTC-8 to UTC+2",
-   "cities": [],
-   "url": "https://news.ycombinator.com/item?id=49931740",
-   "posted": "2026-10-02",
-   "closes": null,
-   "salary": null,
-   "score": 2,
-   "why": "Data science role. Posted in HN \"Ask HN: Who is hiring? (October 2026)\".",
-   "level": "mid",
-   "tags": [
-    "research",
-    "data science"
-   ],
-   "source": "hackernews",
-   "firstSeen": "2026-10-13T22:54:59+00:00",
-   "lastSeen": "2026-11-30T17:53:17+00:00",
-   "active": false,
-   "closedSeen": "2026-12-01T17:30:38+00:00"
-  },
-  {
-   "id": "hn-49929588-noengineerneededwill",
-   "company": "Looking for a commercial co-founder",
-   "companyType": "startup",
-   "title": "No engineer needed - will go to spam. No AI email - will go to blocked.",
-   "location": "Europe / US Remote",
-   "cities": [],
-   "url": "https://news.ycombinator.com/item?id=49929588",
-   "posted": "2026-10-02",
-   "closes": null,
-   "salary": null,
-   "score": 2,
-   "why": "Relevant ML or data role. Posted in HN \"Ask HN: Who is hiring? (October 2026)\".",
-   "level": "mid",
-   "tags": [
-    "engineering"
-   ],
-   "source": "hackernews",
-   "firstSeen": "2026-10-13T22:54:59+00:00",
-   "lastSeen": "2026-11-30T17:53:17+00:00",
-   "active": false,
-   "closedSeen": "2026-12-01T17:30:38+00:00"
   },
   {
    "id": "ashby-lumai-e4324a57-ee8",
@@ -9093,7 +8755,8 @@
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
    "lastSeen": "2026-12-08T11:54:20+00:00",
-   "active": true
+   "active": false,
+   "closedSeen": "2026-12-09T12:53:25+00:00"
   },
   {
    "id": "wk-luminance-1-E045EF5A7A",
@@ -9116,7 +8779,7 @@
    ],
    "source": "workable",
    "firstSeen": "2026-10-13T19:25:40+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -9140,7 +8803,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-11-27T09:43:24+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -9164,7 +8827,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-12-08T11:54:20+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -9186,7 +8849,7 @@
    "tags": [],
    "source": "hackernews",
    "firstSeen": "2026-11-13T08:06:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -9208,7 +8871,7 @@
    "tags": [],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -9232,7 +8895,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-11-04T07:32:14+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -9256,32 +8919,8 @@
    ],
    "source": "page",
    "firstSeen": "2026-11-11T07:46:49+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
-  },
-  {
-   "id": "hn-49980976-datascientistuscanad",
-   "company": "Oscilar.com",
-   "companyType": "startup",
-   "title": "Data Scientist (US/Canada)",
-   "location": "REMOTE (US/Canada/Brazil/Poland/UK/India)",
-   "cities": [],
-   "url": "https://news.ycombinator.com/item?id=49980976",
-   "posted": "2026-10-06",
-   "closes": null,
-   "salary": null,
-   "score": 2,
-   "why": "Data science role. Posted in HN \"Ask HN: Who is hiring? (October 2026)\".",
-   "level": "mid",
-   "tags": [
-    "research",
-    "data science"
-   ],
-   "source": "hackernews",
-   "firstSeen": "2026-10-13T22:54:59+00:00",
-   "lastSeen": "2026-11-30T17:53:17+00:00",
-   "active": false,
-   "closedSeen": "2026-12-01T17:30:38+00:00"
   },
   {
    "id": "wk-oxford-quantum-circuits-8-7DE0F3BEB7",
@@ -9331,54 +8970,8 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-11-04T07:32:14+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
-  },
-  {
-   "id": "hn-49976516-machinelearningegine",
-   "company": "Rivian Automotive",
-   "companyType": "startup",
-   "title": "Machine Learning Egineer",
-   "location": "London",
-   "cities": [
-    "london"
-   ],
-   "url": "https://news.ycombinator.com/item?id=49976516",
-   "posted": "2026-10-06",
-   "closes": null,
-   "salary": null,
-   "score": 2,
-   "why": "Relevant ML or data role. Posted in HN \"Ask HN: Who is hiring? (October 2026)\".",
-   "level": "mid",
-   "tags": [],
-   "source": "hackernews",
-   "firstSeen": "2026-10-13T22:54:59+00:00",
-   "lastSeen": "2026-11-30T17:53:17+00:00",
-   "active": false,
-   "closedSeen": "2026-12-01T17:30:38+00:00"
-  },
-  {
-   "id": "hn-49976516-senioraiinfra",
-   "company": "Rivian Automotive",
-   "companyType": "startup",
-   "title": "Senior AI infra",
-   "location": "London",
-   "cities": [
-    "london"
-   ],
-   "url": "https://news.ycombinator.com/item?id=49976516",
-   "posted": "2026-10-06",
-   "closes": null,
-   "salary": null,
-   "score": 2,
-   "why": "Relevant ML or data role. Posted in HN \"Ask HN: Who is hiring? (October 2026)\".",
-   "level": "senior",
-   "tags": [],
-   "source": "hackernews",
-   "firstSeen": "2026-10-13T22:54:59+00:00",
-   "lastSeen": "2026-11-30T17:53:17+00:00",
-   "active": false,
-   "closedSeen": "2026-12-01T17:30:38+00:00"
   },
   {
    "id": "pg-careerssnapcomjobslangen-jobidR0047179amplangenUS",
@@ -9402,7 +8995,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -9426,7 +9019,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-12-02T22:47:47+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -9475,7 +9068,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -9499,7 +9092,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -9521,7 +9114,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-11-13T08:06:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -9543,7 +9136,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-11-16T14:24:37+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -9568,7 +9161,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -9590,7 +9183,7 @@
    "tags": [],
    "source": "hackernews",
    "firstSeen": "2026-11-03T07:58:21+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -9614,7 +9207,7 @@
    ],
    "source": "hackernews",
    "firstSeen": "2026-12-08T11:54:20+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -9638,7 +9231,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -9662,7 +9255,7 @@
    ],
    "source": "pinpoint",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -9687,7 +9280,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -9712,7 +9305,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -9737,7 +9330,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-11-07T07:15:32+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -9762,7 +9355,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -9787,7 +9380,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -9812,7 +9405,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-11-07T07:15:32+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -9837,7 +9430,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-12-08T11:54:20+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -9861,7 +9454,7 @@
    ],
    "source": "ashby",
    "firstSeen": "2026-10-13T18:41:35+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -9885,7 +9478,7 @@
    ],
    "source": "amazon",
    "firstSeen": "2026-10-27T06:21:53+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -9930,7 +9523,7 @@
    "tags": [],
    "source": "page",
    "firstSeen": "2026-10-29T19:23:01+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -9954,7 +9547,7 @@
    ],
    "source": "page",
    "firstSeen": "2026-10-14T12:55:49+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -9998,7 +9591,7 @@
    "tags": [],
    "source": "ashby",
    "firstSeen": "2026-10-16T22:18:00+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -10020,7 +9613,7 @@
    "tags": [],
    "source": "ashby",
    "firstSeen": "2026-11-06T07:58:26+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -10044,7 +9637,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-13T18:38:44+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -10068,7 +9661,7 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-10-28T06:53:53+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
   },
   {
@@ -10092,33 +9685,8 @@
    ],
    "source": "greenhouse",
    "firstSeen": "2026-11-24T11:02:29+00:00",
-   "lastSeen": "2026-12-08T11:54:20+00:00",
+   "lastSeen": "2026-12-09T12:53:25+00:00",
    "active": true
-  },
-  {
-   "id": "hn-49930260-fullstackfrontendbac",
-   "company": "lovable",
-   "companyType": "startup",
-   "title": "full-stack, frontend, backend, infra design, and ai research",
-   "location": "stockholm, london (in-person)",
-   "cities": [
-    "london"
-   ],
-   "url": "https://news.ycombinator.com/item?id=49930260",
-   "posted": "2026-10-02",
-   "closes": null,
-   "salary": null,
-   "score": 1,
-   "why": "More infrastructure than modelling. Posted in HN \"Ask HN: Who is hiring? (October 2026)\".",
-   "level": "mid",
-   "tags": [
-    "research"
-   ],
-   "source": "hackernews",
-   "firstSeen": "2026-10-13T22:54:59+00:00",
-   "lastSeen": "2026-11-30T17:53:17+00:00",
-   "active": false,
-   "closedSeen": "2026-12-01T17:30:38+00:00"
   }
  ]
 }
