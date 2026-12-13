@@ -1,17 +1,19 @@
 {
- "lastRun": "2026-12-12T15:39:19+00:00",
+ "lastRun": "2026-12-13T14:30:29+00:00",
  "boardsTotal": 156,
- "boardsOk": 152,
+ "boardsOk": 150,
  "boardsFailed": [
+  "American Express Global Business Travel",
   "Fractile",
+  "Zebra Technologies (London)",
   "Arthos",
   "DeepAlert",
   "Stateful Robotics"
  ],
- "jobsActive": 367,
- "newThisRun": 3,
+ "jobsActive": 368,
+ "newThisRun": 1,
  "notes": [
-  "jobs.ac.uk: 305 results scanned",
+  "jobs.ac.uk: 304 results scanned",
   "cam.ac.uk: 77 vacancies scanned",
   "Adzuna: skipped (no API key set)",
   "Hacker News: 14 UK roles kept",
@@ -46,7 +48,7 @@
    "company": "American Express Global Business Travel",
    "ats": "workday",
    "slug": "travelhrportal|wd1|Jobs",
-   "status": "ok: 200 jobs, 1 kept"
+   "status": "board not reachable {}"
   },
   {
    "company": "Antare",
@@ -154,7 +156,7 @@
    "company": "Cohere",
    "ats": "ashby",
    "slug": "cohere",
-   "status": "ok: 116 jobs, 12 kept"
+   "status": "ok: 117 jobs, 12 kept"
   },
   {
    "company": "Condukt",
@@ -214,7 +216,7 @@
    "company": "ElevenLabs",
    "ats": "ashby",
    "slug": "elevenlabs",
-   "status": "ok: 84 jobs, 3 kept"
+   "status": "ok: 83 jobs, 3 kept"
   },
   {
    "company": "Encord",
@@ -466,7 +468,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "slug": "openai",
-   "status": "ok: 905 jobs, 7 kept"
+   "status": "ok: 904 jobs, 8 kept"
   },
   {
    "company": "Orbital Industries",
@@ -496,7 +498,7 @@
    "company": "PhysicsX",
    "ats": "greenhouse",
    "slug": "physicsx",
-   "status": "ok: 46 jobs, 6 kept"
+   "status": "ok: 45 jobs, 5 kept"
   },
   {
    "company": "Plumerai",
@@ -718,7 +720,7 @@
    "company": "Zebra Technologies (London)",
    "ats": "workday",
    "slug": "zebra|wd501|Zebra_careers",
-   "status": "ok: 200 jobs, 0 kept"
+   "status": "board not reachable {}"
   },
   {
    "company": "44pixels",
@@ -784,7 +786,7 @@
    "company": "CMR Surgical",
    "ats": "page",
    "slug": "https://us.cmrsurgical.com/careers",
-   "status": "ok: 0 jobs, 0 kept"
+   "status": "ok: 1 jobs, 1 kept"
   },
   {
    "company": "Cooperative AI Foundation",
