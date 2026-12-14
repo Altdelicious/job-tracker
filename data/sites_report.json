@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-07T18:03:46+00:00",
+ "ranAt": "2026-12-14T23:43:40+00:00",
  "results": [
   {
    "company": "Google DeepMind",
@@ -161,8 +161,8 @@
    "ats": "page",
    "slug": "https://malted.ai/careers",
    "via": "https://malted.ai/careers",
-   "jobs": 1,
-   "ukJobs": 1
+   "jobs": 0,
+   "ukJobs": 0
   },
   {
    "company": "Archestra",
@@ -195,8 +195,8 @@
    "ats": "page",
    "slug": "https://www.iproov.com/careers",
    "via": "https://www.iproov.com/careers",
-   "jobs": 5,
-   "ukJobs": 5
+   "jobs": 6,
+   "ukJobs": 6
   },
   {
    "company": "Partly",
@@ -328,12 +328,7 @@
    "company": "DeepAlert",
    "website": "https://deepalert.ai",
    "guessed": false,
-   "result": "page",
-   "ats": "page",
-   "slug": "https://www.deepalert.ai/careers/",
-   "via": "https://www.deepalert.ai/careers/",
-   "jobs": 0,
-   "ukJobs": 0
+   "result": "no careers page found"
   },
   {
    "company": "Tenyks",
@@ -417,8 +412,8 @@
    "ats": "page",
    "slug": "https://us.cmrsurgical.com/careers",
    "via": "https://us.cmrsurgical.com/careers",
-   "jobs": 2,
-   "ukJobs": 2
+   "jobs": 1,
+   "ukJobs": 1
   },
   {
    "company": "Automata",
@@ -442,12 +437,7 @@
    "company": "Stateful Robotics",
    "website": "https://statefulrobotics.com/",
    "guessed": true,
-   "result": "page",
-   "ats": "page",
-   "slug": "https://statefulrobotics.com/careers-research-engineer-oct26/",
-   "via": "https://statefulrobotics.com/careers-research-engineer-oct26/",
-   "jobs": 0,
-   "ukJobs": 0
+   "result": "no careers page found"
   },
   {
    "company": "Optellum",
@@ -558,8 +548,8 @@
    "guessed": false,
    "result": "page",
    "ats": "page",
-   "slug": "https://www.cooperativeai.com/post/supporting-early-career-researchers-with-our-recent-partnerships",
-   "via": "https://www.cooperativeai.com/post/supporting-early-career-researchers-with-our-recent-partnerships",
+   "slug": "https://www.cooperativeai.com/job-listing/special-projects-lead",
+   "via": "https://www.cooperativeai.com/job-listing/special-projects-lead",
    "jobs": 0,
    "ukJobs": 0
   },
@@ -621,9 +611,14 @@
   },
   {
    "company": "Solvo.ai",
-   "website": "https://solvoai.ai/",
+   "website": "https://www.solvo.ai/",
    "guessed": true,
-   "result": "no careers page found"
+   "result": "page",
+   "ats": "page",
+   "slug": "https://www.solvo.ai/careers",
+   "via": "https://www.solvo.ai/careers",
+   "jobs": 1,
+   "ukJobs": 1
   },
   {
    "company": "Perspectum",
@@ -639,8 +634,8 @@
    "ats": "page",
    "slug": "https://www.gresearch.com/vacancies/",
    "via": "https://www.gresearch.com/vacancies/",
-   "jobs": 59,
-   "ukJobs": 59
+   "jobs": 55,
+   "ukJobs": 55
   },
   {
    "company": "Snap Inc. (London)",
@@ -682,8 +677,8 @@
    "ats": "page",
    "slug": "https://www.cambridgeconsultants.com/careers/",
    "via": "https://www.cambridgeconsultants.com/careers/",
-   "jobs": 44,
-   "ukJobs": 44
+   "jobs": 45,
+   "ukJobs": 45
   },
   {
    "company": "The Alan Turing Institute",
