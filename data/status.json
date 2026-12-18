@@ -1,20 +1,21 @@
 {
- "lastRun": "2026-12-17T07:21:39+00:00",
+ "lastRun": "2026-12-18T06:42:16+00:00",
  "boardsTotal": 156,
- "boardsOk": 150,
+ "boardsOk": 149,
  "boardsFailed": [
   "American Express Global Business Travel",
   "Fractile",
   "Speechmatics",
+  "Zebra Technologies (London)",
   "Arthos",
   "DeepAlert",
   "Stateful Robotics"
  ],
- "jobsActive": 358,
- "newThisRun": 1,
+ "jobsActive": 362,
+ "newThisRun": 5,
  "notes": [
-  "jobs.ac.uk: 308 results scanned",
-  "cam.ac.uk: 84 vacancies scanned",
+  "jobs.ac.uk: 316 results scanned",
+  "cam.ac.uk: 86 vacancies scanned",
   "Adzuna: skipped (no API key set)",
   "Hacker News: 14 UK roles kept",
   "Amazon: 50 scanned, 13 kept"
@@ -24,7 +25,7 @@
    "company": "9fin",
    "ats": "ashby",
    "slug": "9fin",
-   "status": "ok: 35 jobs, 2 kept"
+   "status": "ok: 33 jobs, 1 kept"
   },
   {
    "company": "Adarga",
@@ -60,7 +61,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "slug": "anthropic",
-   "status": "ok: 719 jobs, 13 kept"
+   "status": "ok: 720 jobs, 13 kept"
   },
   {
    "company": "Apollo Research",
@@ -72,7 +73,7 @@
    "company": "Applied AGI",
    "ats": "ashby",
    "slug": "applied",
-   "status": "ok: 244 jobs, 3 kept"
+   "status": "ok: 243 jobs, 3 kept"
   },
   {
    "company": "Archer",
@@ -90,7 +91,7 @@
    "company": "ASOS",
    "ats": "smartrecruiters",
    "slug": "asos",
-   "status": "ok: 59 jobs, 13 kept"
+   "status": "ok: 57 jobs, 13 kept"
   },
   {
    "company": "Atlas",
@@ -156,13 +157,13 @@
    "company": "Cohere",
    "ats": "ashby",
    "slug": "cohere",
-   "status": "ok: 127 jobs, 12 kept"
+   "status": "ok: 130 jobs, 12 kept"
   },
   {
    "company": "Condukt",
    "ats": "ashby",
    "slug": "condukt",
-   "status": "ok: 13 jobs, 0 kept"
+   "status": "ok: 12 jobs, 0 kept"
   },
   {
    "company": "Coral",
@@ -192,7 +193,7 @@
    "company": "Dexory",
    "ats": "greenhouse",
    "slug": "dexory",
-   "status": "ok: 27 jobs, 0 kept"
+   "status": "ok: 26 jobs, 0 kept"
   },
   {
    "company": "digiLab",
@@ -222,7 +223,7 @@
    "company": "Encord",
    "ats": "ashby",
    "slug": "encord",
-   "status": "ok: 34 jobs, 3 kept"
+   "status": "ok: 35 jobs, 3 kept"
   },
   {
    "company": "Ethos",
@@ -234,19 +235,19 @@
    "company": "Faculty",
    "ats": "ashby",
    "slug": "faculty",
-   "status": "ok: 104 jobs, 35 kept"
+   "status": "ok: 103 jobs, 35 kept"
   },
   {
    "company": "Flo Health",
    "ats": "greenhouse",
    "slug": "flohealth",
-   "status": "ok: 38 jobs, 3 kept"
+   "status": "ok: 39 jobs, 3 kept"
   },
   {
    "company": "FluidStack",
    "ats": "ashby",
    "slug": "fluidstack",
-   "status": "ok: 213 jobs, 0 kept"
+   "status": "ok: 218 jobs, 0 kept"
   },
   {
    "company": "Fractile",
@@ -258,7 +259,7 @@
    "company": "Fuse Energy",
    "ats": "workable",
    "slug": "fuseenergy",
-   "status": "ok: 103 jobs, 5 kept"
+   "status": "ok: 108 jobs, 5 kept"
   },
   {
    "company": "Gigaton",
@@ -288,7 +289,7 @@
    "company": "Helsing",
    "ats": "greenhouse",
    "slug": "helsing",
-   "status": "ok: 158 jobs, 7 kept"
+   "status": "ok: 153 jobs, 7 kept"
   },
   {
    "company": "Hiverge",
@@ -300,7 +301,7 @@
    "company": "Humanoid",
    "ats": "ashby",
    "slug": "humanoid",
-   "status": "ok: 83 jobs, 13 kept"
+   "status": "ok: 82 jobs, 13 kept"
   },
   {
    "company": "Improbable",
@@ -330,7 +331,7 @@
    "company": "Isomorphic Labs",
    "ats": "greenhouse",
    "slug": "isomorphiclabs",
-   "status": "ok: 39 jobs, 6 kept"
+   "status": "ok: 38 jobs, 6 kept"
   },
   {
    "company": "iwoca",
@@ -348,7 +349,7 @@
    "company": "Kraken",
    "ats": "ashby",
    "slug": "krakentech",
-   "status": "ok: 60 jobs, 0 kept"
+   "status": "ok: 57 jobs, 0 kept"
   },
   {
    "company": "Latent Labs",
@@ -366,13 +367,13 @@
    "company": "Lighthouse",
    "ats": "greenhouse",
    "slug": "lighthouse",
-   "status": "ok: 25 jobs, 0 kept"
+   "status": "ok: 26 jobs, 0 kept"
   },
   {
    "company": "Lindus Health",
    "ats": "ashby",
    "slug": "lindus",
-   "status": "ok: 1 jobs, 0 kept"
+   "status": "ok: 0 jobs, 0 kept"
   },
   {
    "company": "Luma AI",
@@ -420,13 +421,13 @@
    "company": "Mistral AI",
    "ats": "ashby",
    "slug": "mistral.ai",
-   "status": "ok: 295 jobs, 30 kept"
+   "status": "ok: 292 jobs, 31 kept"
   },
   {
    "company": "Multiverse",
    "ats": "ashby",
    "slug": "multiverse",
-   "status": "ok: 19 jobs, 3 kept"
+   "status": "ok: 15 jobs, 3 kept"
   },
   {
    "company": "Neurolabs",
@@ -438,7 +439,7 @@
    "company": "Nevis",
    "ats": "ashby",
    "slug": "nevis",
-   "status": "ok: 24 jobs, 2 kept"
+   "status": "ok: 25 jobs, 2 kept"
   },
   {
    "company": "Nous",
@@ -456,19 +457,19 @@
    "company": "Odyssey",
    "ats": "ashby",
    "slug": "odyssey",
-   "status": "ok: 3 jobs, 0 kept"
+   "status": "ok: 4 jobs, 0 kept"
   },
   {
    "company": "Olix",
    "ats": "ashby",
    "slug": "olix",
-   "status": "ok: 32 jobs, 1 kept"
+   "status": "ok: 31 jobs, 1 kept"
   },
   {
    "company": "OpenAI",
    "ats": "ashby",
    "slug": "openai",
-   "status": "ok: 898 jobs, 8 kept"
+   "status": "ok: 890 jobs, 8 kept"
   },
   {
    "company": "Orbital Industries",
@@ -486,7 +487,7 @@
    "company": "Oxford Quantum Circuits",
    "ats": "workable",
    "slug": "oxford-quantum-circuits-8",
-   "status": "ok: 43 jobs, 0 kept"
+   "status": "ok: 42 jobs, 0 kept"
   },
   {
    "company": "Paid",
@@ -510,7 +511,7 @@
    "company": "PolyAI",
    "ats": "greenhouse",
    "slug": "polyai",
-   "status": "ok: 7 jobs, 1 kept"
+   "status": "ok: 6 jobs, 1 kept"
   },
   {
    "company": "Prima Mente",
@@ -522,19 +523,19 @@
    "company": "Prolific",
    "ats": "greenhouse",
    "slug": "prolific",
-   "status": "ok: 35 jobs, 2 kept"
+   "status": "ok: 37 jobs, 4 kept"
   },
   {
    "company": "Quantexa",
    "ats": "ashby",
    "slug": "quantexa",
-   "status": "ok: 63 jobs, 0 kept"
+   "status": "ok: 64 jobs, 0 kept"
   },
   {
    "company": "Recraft",
    "ats": "ashby",
    "slug": "recraft",
-   "status": "ok: 2 jobs, 0 kept"
+   "status": "ok: 1 jobs, 0 kept"
   },
   {
    "company": "Recycleye",
@@ -552,7 +553,7 @@
    "company": "Riverlane",
    "ats": "greenhouse",
    "slug": "riverlane",
-   "status": "ok: 32 jobs, 3 kept"
+   "status": "ok: 31 jobs, 3 kept"
   },
   {
    "company": "SalesAPE.ai",
@@ -600,7 +601,7 @@
    "company": "Sona",
    "ats": "ashby",
    "slug": "sona",
-   "status": "ok: 12 jobs, 0 kept"
+   "status": "ok: 14 jobs, 0 kept"
   },
   {
    "company": "SpAItial",
@@ -630,7 +631,7 @@
    "company": "Synthesia",
    "ats": "ashby",
    "slug": "synthesia",
-   "status": "ok: 16 jobs, 0 kept"
+   "status": "ok: 12 jobs, 0 kept"
   },
   {
    "company": "Tem",
@@ -654,7 +655,7 @@
    "company": "Thought Machine",
    "ats": "ashby",
    "slug": "thought-machine",
-   "status": "ok: 28 jobs, 0 kept"
+   "status": "ok: 27 jobs, 0 kept"
   },
   {
    "company": "TidalSense",
@@ -678,13 +679,13 @@
    "company": "UK AI Security Institute",
    "ats": "greenhouse",
    "slug": "aisi",
-   "status": "ok: 10 jobs, 3 kept"
+   "status": "ok: 10 jobs, 4 kept"
   },
   {
    "company": "Ultralytics",
    "ats": "ashby",
    "slug": "ultralytics",
-   "status": "ok: 14 jobs, 0 kept"
+   "status": "ok: 15 jobs, 0 kept"
   },
   {
    "company": "Unitary",
@@ -708,19 +709,19 @@
    "company": "Wayve",
    "ats": "ashby",
    "slug": "wayve",
-   "status": "ok: 138 jobs, 8 kept"
+   "status": "ok: 139 jobs, 8 kept"
   },
   {
    "company": "Xantura",
    "ats": "pinpoint",
    "slug": "xantura",
-   "status": "ok: 9 jobs, 2 kept"
+   "status": "ok: 8 jobs, 2 kept"
   },
   {
    "company": "Zebra Technologies (London)",
    "ats": "workday",
    "slug": "zebra|wd501|Zebra_careers",
-   "status": "ok: 140 jobs, 0 kept"
+   "status": "board not reachable {}"
   },
   {
    "company": "44pixels",
@@ -786,7 +787,7 @@
    "company": "CMR Surgical",
    "ats": "page",
    "slug": "https://us.cmrsurgical.com/careers",
-   "status": "ok: 0 jobs, 0 kept"
+   "status": "ok: 1 jobs, 1 kept"
   },
   {
    "company": "Cooperative AI Foundation",
@@ -822,7 +823,7 @@
    "company": "G-Research",
    "ats": "page",
    "slug": "https://www.gresearch.com/vacancies/",
-   "status": "ok: 53 jobs, 18 kept"
+   "status": "ok: 54 jobs, 18 kept"
   },
   {
    "company": "Huma",
@@ -864,7 +865,7 @@
    "company": "MATS",
    "ats": "page",
    "slug": "https://www.matsprogram.org/careers",
-   "status": "ok: 3 jobs, 0 kept"
+   "status": "ok: 0 jobs, 0 kept"
   },
   {
    "company": "Nscale",
@@ -918,7 +919,7 @@
    "company": "Snap Inc. (London)",
    "ats": "page",
    "slug": "https://careers.snap.com/jobs?lang=en-US",
-   "status": "ok: 120 jobs, 15 kept"
+   "status": "ok: 116 jobs, 15 kept"
   },
   {
    "company": "Solvo.ai",
