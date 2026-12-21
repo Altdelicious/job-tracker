@@ -1,20 +1,20 @@
 {
- "lastRun": "2026-12-20T06:30:14+00:00",
+ "lastRun": "2026-12-21T07:20:33+00:00",
  "boardsTotal": 156,
  "boardsOk": 150,
  "boardsFailed": [
-  "American Express Global Business Travel",
   "Fractile",
   "Speechmatics",
+  "Zebra Technologies (London)",
   "Arthos",
   "DeepAlert",
   "Stateful Robotics"
  ],
- "jobsActive": 365,
+ "jobsActive": 364,
  "newThisRun": 0,
  "notes": [
-  "jobs.ac.uk: 319 results scanned",
-  "cam.ac.uk: 90 vacancies scanned",
+  "jobs.ac.uk: 315 results scanned",
+  "cam.ac.uk: 83 vacancies scanned",
   "Adzuna: skipped (no API key set)",
   "Hacker News: 14 UK roles kept",
   "Amazon: 48 scanned, 13 kept"
@@ -48,7 +48,7 @@
    "company": "American Express Global Business Travel",
    "ats": "workday",
    "slug": "travelhrportal|wd1|Jobs",
-   "status": "board not reachable {}"
+   "status": "ok: 20 jobs, 0 kept"
   },
   {
    "company": "Antare",
@@ -60,7 +60,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "slug": "anthropic",
-   "status": "ok: 727 jobs, 12 kept"
+   "status": "ok: 723 jobs, 12 kept"
   },
   {
    "company": "Apollo Research",
@@ -192,7 +192,7 @@
    "company": "Dexory",
    "ats": "greenhouse",
    "slug": "dexory",
-   "status": "ok: 26 jobs, 0 kept"
+   "status": "ok: 27 jobs, 0 kept"
   },
   {
    "company": "digiLab",
@@ -216,7 +216,7 @@
    "company": "ElevenLabs",
    "ats": "ashby",
    "slug": "elevenlabs",
-   "status": "ok: 87 jobs, 3 kept"
+   "status": "ok: 86 jobs, 3 kept"
   },
   {
    "company": "Encord",
@@ -336,7 +336,7 @@
    "company": "iwoca",
    "ats": "ashby",
    "slug": "iwoca.co.uk",
-   "status": "ok: 42 jobs, 5 kept"
+   "status": "ok: 44 jobs, 5 kept"
   },
   {
    "company": "Ki Insurance",
@@ -408,7 +408,7 @@
    "company": "Mimica",
    "ats": "ashby",
    "slug": "mimica",
-   "status": "ok: 16 jobs, 1 kept"
+   "status": "ok: 17 jobs, 1 kept"
   },
   {
    "company": "Mind Foundry",
@@ -444,7 +444,7 @@
    "company": "Nous",
    "ats": "ashby",
    "slug": "nous",
-   "status": "ok: 12 jobs, 0 kept"
+   "status": "ok: 13 jobs, 0 kept"
   },
   {
    "company": "Occam Industries",
@@ -468,7 +468,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "slug": "openai",
-   "status": "ok: 906 jobs, 9 kept"
+   "status": "ok: 905 jobs, 9 kept"
   },
   {
    "company": "Orbital Industries",
@@ -678,7 +678,7 @@
    "company": "UK AI Security Institute",
    "ats": "greenhouse",
    "slug": "aisi",
-   "status": "ok: 13 jobs, 4 kept"
+   "status": "ok: 12 jobs, 4 kept"
   },
   {
    "company": "Ultralytics",
@@ -720,7 +720,7 @@
    "company": "Zebra Technologies (London)",
    "ats": "workday",
    "slug": "zebra|wd501|Zebra_careers",
-   "status": "ok: 100 jobs, 0 kept"
+   "status": "board not reachable {}"
   },
   {
    "company": "44pixels",
@@ -822,7 +822,7 @@
    "company": "G-Research",
    "ats": "page",
    "slug": "https://www.gresearch.com/vacancies/",
-   "status": "ok: 53 jobs, 18 kept"
+   "status": "ok: 50 jobs, 18 kept"
   },
   {
    "company": "Huma",
