@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-14T23:43:40+00:00",
+ "ranAt": "2026-12-21T13:49:51+00:00",
  "results": [
   {
    "company": "Google DeepMind",
@@ -102,7 +102,12 @@
    "company": "Anam",
    "website": "https://anam.ai",
    "guessed": false,
-   "result": "no careers page found"
+   "result": "platform",
+   "ats": "ashby",
+   "slug": "anam",
+   "via": "https://anam.ai/about#careers",
+   "jobs": 0,
+   "ukJobs": 0
   },
   {
    "company": "Etcembly",
@@ -519,12 +524,7 @@
   {
    "company": "Conjecture",
    "website": "https://conjecture.dev",
-   "guessed": false,
-   "result": "platform (feed did not answer)",
-   "ats": "lever",
-   "slug": "Conjecture",
-   "via": "https://jobs.lever.co/Conjecture/d0f49652-e2ba-4dc5-ba7a-7822b5fb2cbf",
-   "jobs": null
+   "result": "website not reachable"
   },
   {
    "company": "LabGenius",
@@ -578,8 +578,8 @@
    "ats": "page",
    "slug": "https://www.matsprogram.org/careers",
    "via": "https://www.matsprogram.org/careers",
-   "jobs": 3,
-   "ukJobs": 3
+   "jobs": 0,
+   "ukJobs": 0
   },
   {
    "company": "OmniBuds",
@@ -634,8 +634,8 @@
    "ats": "page",
    "slug": "https://www.gresearch.com/vacancies/",
    "via": "https://www.gresearch.com/vacancies/",
-   "jobs": 55,
-   "ukJobs": 55
+   "jobs": 49,
+   "ukJobs": 49
   },
   {
    "company": "Snap Inc. (London)",
@@ -645,8 +645,8 @@
    "ats": "page",
    "slug": "https://careers.snap.com/jobs?lang=en-US",
    "via": "https://careers.snap.com/jobs?lang=en-US",
-   "jobs": 120,
-   "ukJobs": 120
+   "jobs": 116,
+   "ukJobs": 116
   },
   {
    "company": "Autodesk (London)",
@@ -677,8 +677,8 @@
    "ats": "page",
    "slug": "https://www.cambridgeconsultants.com/careers/",
    "via": "https://www.cambridgeconsultants.com/careers/",
-   "jobs": 45,
-   "ukJobs": 45
+   "jobs": 46,
+   "ukJobs": 46
   },
   {
    "company": "The Alan Turing Institute",

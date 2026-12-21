@@ -73,6 +73,18 @@
    "via": "https://www.amexglobalbusinesstravel.com/au/about/careers/"
   },
   {
+   "company": "Anam",
+   "ats": "ashby",
+   "slug": "anam",
+   "type": "startup",
+   "fit": "H",
+   "city": "London",
+   "confidence": "high",
+   "enabled": true,
+   "source": "site",
+   "via": "https://anam.ai/about#careers"
+  },
+  {
    "company": "Antare",
    "ats": "teamtailor",
    "slug": "antaretechnology-1748341798",
