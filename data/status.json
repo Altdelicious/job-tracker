@@ -1,33 +1,25 @@
 {
- "lastRun": "2026-12-21T13:49:51+00:00",
+ "lastRun": "2026-12-22T07:36:55+00:00",
  "boardsTotal": 157,
- "boardsOk": 141,
+ "boardsOk": 149,
  "boardsFailed": [
   "American Express Global Business Travel",
-  "Brainomix",
-  "DYAD",
   "Fractile",
-  "Fuse Energy",
-  "Ki Insurance",
-  "Luminance",
-  "Neurolabs",
-  "Oxford Quantum Circuits",
+  "Healx",
   "Speechmatics",
-  "Theia Insights",
-  "TidalSense",
-  "Unitary",
+  "Zebra Technologies (London)",
   "Arthos",
   "DeepAlert",
   "Stateful Robotics"
  ],
- "jobsActive": 364,
- "newThisRun": 1,
+ "jobsActive": 367,
+ "newThisRun": 4,
  "notes": [
-  "jobs.ac.uk: 322 results scanned",
-  "cam.ac.uk: 86 vacancies scanned",
+  "jobs.ac.uk: 324 results scanned",
+  "cam.ac.uk: 90 vacancies scanned",
   "Adzuna: skipped (no API key set)",
   "Hacker News: 14 UK roles kept",
-  "Amazon: 47 scanned, 13 kept"
+  "Amazon: 48 scanned, 14 kept"
  ],
  "boards": [
   {
@@ -76,7 +68,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "slug": "anthropic",
-   "status": "ok: 722 jobs, 12 kept"
+   "status": "ok: 732 jobs, 12 kept"
   },
   {
    "company": "Apollo Research",
@@ -136,7 +128,7 @@
    "company": "Brainomix",
    "ats": "workable",
    "slug": "brainomix-2",
-   "status": "board not reachable {\"https://apply.workable.com/api/v1/widget/accounts/brainomix-2\": 429, \"https://www.workable.com/api/accounts/brainomix-2\": 429}"
+   "status": "ok: 0 jobs, 0 kept"
   },
   {
    "company": "Callosum",
@@ -172,7 +164,7 @@
    "company": "Cohere",
    "ats": "ashby",
    "slug": "cohere",
-   "status": "ok: 136 jobs, 12 kept"
+   "status": "ok: 139 jobs, 12 kept"
   },
   {
    "company": "Condukt",
@@ -190,7 +182,7 @@
    "company": "CuspAI",
    "ats": "ashby",
    "slug": "cuspai",
-   "status": "ok: 27 jobs, 2 kept"
+   "status": "ok: 25 jobs, 3 kept"
   },
   {
    "company": "Cyted Health",
@@ -202,7 +194,7 @@
    "company": "Dex",
    "ats": "ashby",
    "slug": "dex",
-   "status": "ok: 9 jobs, 0 kept"
+   "status": "ok: 10 jobs, 0 kept"
   },
   {
    "company": "Dexory",
@@ -214,7 +206,7 @@
    "company": "digiLab",
    "ats": "greenhouse",
    "slug": "digilab",
-   "status": "ok: 7 jobs, 0 kept"
+   "status": "ok: 6 jobs, 0 kept"
   },
   {
    "company": "Dwelly",
@@ -226,19 +218,19 @@
    "company": "DYAD",
    "ats": "workable",
    "slug": "dyad-ai",
-   "status": "board not reachable {\"https://apply.workable.com/api/v1/widget/accounts/dyad-ai\": 429, \"https://www.workable.com/api/accounts/dyad-ai\": 429}"
+   "status": "ok: 0 jobs, 0 kept"
   },
   {
    "company": "ElevenLabs",
    "ats": "ashby",
    "slug": "elevenlabs",
-   "status": "ok: 84 jobs, 3 kept"
+   "status": "ok: 79 jobs, 3 kept"
   },
   {
    "company": "Encord",
    "ats": "ashby",
    "slug": "encord",
-   "status": "ok: 34 jobs, 2 kept"
+   "status": "ok: 32 jobs, 2 kept"
   },
   {
    "company": "Ethos",
@@ -262,7 +254,7 @@
    "company": "FluidStack",
    "ats": "ashby",
    "slug": "fluidstack",
-   "status": "ok: 218 jobs, 0 kept"
+   "status": "ok: 219 jobs, 0 kept"
   },
   {
    "company": "Fractile",
@@ -274,7 +266,7 @@
    "company": "Fuse Energy",
    "ats": "workable",
    "slug": "fuseenergy",
-   "status": "board not reachable {\"https://apply.workable.com/api/v1/widget/accounts/fuseenergy\": 429, \"https://www.workable.com/api/accounts/fuseenergy\": 429}"
+   "status": "ok: 114 jobs, 5 kept"
   },
   {
    "company": "Gigaton",
@@ -298,25 +290,25 @@
    "company": "Healx",
    "ats": "lever",
    "slug": "healx",
-   "status": "ok: 1 jobs, 0 kept"
+   "status": "board not reachable {\"https://api.lever.co/v0/postings/healx\": 200, \"https://api.eu.lever.co/v0/postings/healx\": 404}"
   },
   {
    "company": "Helsing",
    "ats": "greenhouse",
    "slug": "helsing",
-   "status": "ok: 152 jobs, 7 kept"
+   "status": "ok: 151 jobs, 7 kept"
   },
   {
    "company": "Hiverge",
    "ats": "ashby",
    "slug": "hiverge",
-   "status": "ok: 8 jobs, 2 kept"
+   "status": "ok: 7 jobs, 2 kept"
   },
   {
    "company": "Humanoid",
    "ats": "ashby",
    "slug": "humanoid",
-   "status": "ok: 81 jobs, 12 kept"
+   "status": "ok: 80 jobs, 12 kept"
   },
   {
    "company": "Improbable",
@@ -358,13 +350,13 @@
    "company": "Ki Insurance",
    "ats": "workable",
    "slug": "ki-insurance",
-   "status": "board not reachable {\"https://apply.workable.com/api/v1/widget/accounts/ki-insurance\": 429, \"https://www.workable.com/api/accounts/ki-insurance\": 429}"
+   "status": "ok: 16 jobs, 1 kept"
   },
   {
    "company": "Kraken",
    "ats": "ashby",
    "slug": "krakentech",
-   "status": "ok: 53 jobs, 0 kept"
+   "status": "ok: 52 jobs, 0 kept"
   },
   {
    "company": "Latent Labs",
@@ -382,7 +374,7 @@
    "company": "Lighthouse",
    "ats": "greenhouse",
    "slug": "lighthouse",
-   "status": "ok: 28 jobs, 0 kept"
+   "status": "ok: 22 jobs, 0 kept"
   },
   {
    "company": "Lindus Health",
@@ -394,7 +386,7 @@
    "company": "Luma AI",
    "ats": "ashby",
    "slug": "lumaai",
-   "status": "ok: 11 jobs, 3 kept"
+   "status": "ok: 12 jobs, 3 kept"
   },
   {
    "company": "Lumai",
@@ -406,13 +398,13 @@
    "company": "Luminance",
    "ats": "workable",
    "slug": "luminance-1",
-   "status": "board not reachable {\"https://apply.workable.com/api/v1/widget/accounts/luminance-1\": 429, \"https://www.workable.com/api/accounts/luminance-1\": 429}"
+   "status": "ok: 58 jobs, 3 kept"
   },
   {
    "company": "Maze",
    "ats": "ashby",
    "slug": "mazehq",
-   "status": "ok: 3 jobs, 0 kept"
+   "status": "ok: 4 jobs, 0 kept"
   },
   {
    "company": "Metaview",
@@ -424,7 +416,7 @@
    "company": "Mimica",
    "ats": "ashby",
    "slug": "mimica",
-   "status": "ok: 17 jobs, 1 kept"
+   "status": "ok: 20 jobs, 2 kept"
   },
   {
    "company": "Mind Foundry",
@@ -436,19 +428,19 @@
    "company": "Mistral AI",
    "ats": "ashby",
    "slug": "mistral.ai",
-   "status": "ok: 294 jobs, 33 kept"
+   "status": "ok: 291 jobs, 33 kept"
   },
   {
    "company": "Multiverse",
    "ats": "ashby",
    "slug": "multiverse",
-   "status": "ok: 18 jobs, 3 kept"
+   "status": "ok: 19 jobs, 3 kept"
   },
   {
    "company": "Neurolabs",
    "ats": "workable",
    "slug": "neurolabs",
-   "status": "board not reachable {\"https://apply.workable.com/api/v1/widget/accounts/neurolabs\": 429, \"https://www.workable.com/api/accounts/neurolabs\": 429}"
+   "status": "ok: 0 jobs, 0 kept"
   },
   {
    "company": "Nevis",
@@ -484,7 +476,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "slug": "openai",
-   "status": "ok: 904 jobs, 9 kept"
+   "status": "ok: 892 jobs, 9 kept"
   },
   {
    "company": "Orbital Industries",
@@ -502,7 +494,7 @@
    "company": "Oxford Quantum Circuits",
    "ats": "workable",
    "slug": "oxford-quantum-circuits-8",
-   "status": "board not reachable {\"https://apply.workable.com/api/v1/widget/accounts/oxford-quantum-circuits-8\": 429, \"https://www.workable.com/api/accounts/oxford-quantum-circuits-8\": 429}"
+   "status": "ok: 42 jobs, 0 kept"
   },
   {
    "company": "Paid",
@@ -514,7 +506,7 @@
    "company": "PhysicsX",
    "ats": "greenhouse",
    "slug": "physicsx",
-   "status": "ok: 41 jobs, 5 kept"
+   "status": "ok: 42 jobs, 5 kept"
   },
   {
    "company": "Plumerai",
@@ -544,7 +536,7 @@
    "company": "Quantexa",
    "ats": "ashby",
    "slug": "quantexa",
-   "status": "ok: 63 jobs, 0 kept"
+   "status": "ok: 67 jobs, 0 kept"
   },
   {
    "company": "Recraft",
@@ -646,7 +638,7 @@
    "company": "Synthesia",
    "ats": "ashby",
    "slug": "synthesia",
-   "status": "ok: 11 jobs, 0 kept"
+   "status": "ok: 14 jobs, 0 kept"
   },
   {
    "company": "Tem",
@@ -658,7 +650,7 @@
    "company": "Theia Insights",
    "ats": "workable",
    "slug": "theia-insights",
-   "status": "board not reachable {\"https://apply.workable.com/api/v1/widget/accounts/theia-insights\": 429, \"https://www.workable.com/api/accounts/theia-insights\": 429}"
+   "status": "ok: 1 jobs, 0 kept"
   },
   {
    "company": "Thermoteknix",
@@ -676,7 +668,7 @@
    "company": "TidalSense",
    "ats": "workable",
    "slug": "659534",
-   "status": "board not reachable {\"https://apply.workable.com/api/v1/widget/accounts/659534\": 429, \"https://www.workable.com/api/accounts/659534\": 429}"
+   "status": "ok: 0 jobs, 0 kept"
   },
   {
    "company": "Tractable",
@@ -700,13 +692,13 @@
    "company": "Ultralytics",
    "ats": "ashby",
    "slug": "ultralytics",
-   "status": "ok: 16 jobs, 0 kept"
+   "status": "ok: 17 jobs, 0 kept"
   },
   {
    "company": "Unitary",
    "ats": "workable",
    "slug": "unitary",
-   "status": "board not reachable {\"https://apply.workable.com/api/v1/widget/accounts/unitary\": 429, \"https://www.workable.com/api/accounts/unitary\": 429}"
+   "status": "ok: 1 jobs, 0 kept"
   },
   {
    "company": "V7",
@@ -718,13 +710,13 @@
    "company": "Via (London)",
    "ats": "greenhouse",
    "slug": "via",
-   "status": "ok: 181 jobs, 1 kept"
+   "status": "ok: 182 jobs, 1 kept"
   },
   {
    "company": "Wayve",
    "ats": "ashby",
    "slug": "wayve",
-   "status": "ok: 136 jobs, 8 kept"
+   "status": "ok: 134 jobs, 8 kept"
   },
   {
    "company": "Xantura",
@@ -736,7 +728,7 @@
    "company": "Zebra Technologies (London)",
    "ats": "workday",
    "slug": "zebra|wd501|Zebra_careers",
-   "status": "ok: 180 jobs, 0 kept"
+   "status": "board not reachable {}"
   },
   {
    "company": "44pixels",
@@ -772,7 +764,7 @@
    "company": "Cambridge Consultants",
    "ats": "page",
    "slug": "https://www.cambridgeconsultants.com/careers/",
-   "status": "ok: 46 jobs, 11 kept"
+   "status": "ok: 45 jobs, 11 kept"
   },
   {
    "company": "Cattle Eye",
@@ -922,7 +914,7 @@
    "company": "RHAELM",
    "ats": "page",
    "slug": "https://rhaelm.com/careers",
-   "status": "ok: 2 jobs, 0 kept"
+   "status": "ok: 3 jobs, 0 kept"
   },
   {
    "company": "Siemens Digital Industries Software (Cambridge)",
@@ -934,7 +926,7 @@
    "company": "Snap Inc. (London)",
    "ats": "page",
    "slug": "https://careers.snap.com/jobs?lang=en-US",
-   "status": "ok: 116 jobs, 15 kept"
+   "status": "ok: 118 jobs, 16 kept"
   },
   {
    "company": "Solvo.ai",
