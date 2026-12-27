@@ -1,21 +1,19 @@
 {
- "lastRun": "2026-12-26T07:21:03+00:00",
+ "lastRun": "2026-12-27T07:20:24+00:00",
  "boardsTotal": 157,
- "boardsOk": 149,
+ "boardsOk": 151,
  "boardsFailed": [
-  "American Express Global Business Travel",
   "Boltz",
   "Fractile",
   "Healx",
   "Speechmatics",
   "Arthos",
-  "DeepAlert",
   "Stateful Robotics"
  ],
- "jobsActive": 370,
+ "jobsActive": 369,
  "newThisRun": 0,
  "notes": [
-  "jobs.ac.uk: 330 results scanned",
+  "jobs.ac.uk: 329 results scanned",
   "cam.ac.uk: 96 vacancies scanned",
   "Adzuna: skipped (no API key set)",
   "Hacker News: 14 UK roles kept",
@@ -50,7 +48,7 @@
    "company": "American Express Global Business Travel",
    "ats": "workday",
    "slug": "travelhrportal|wd1|Jobs",
-   "status": "error: JSONDecodeError"
+   "status": "ok: 140 jobs, 0 kept"
   },
   {
    "company": "Anam",
@@ -68,7 +66,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "slug": "anthropic",
-   "status": "ok: 736 jobs, 12 kept"
+   "status": "ok: 738 jobs, 12 kept"
   },
   {
    "company": "Apollo Research",
@@ -728,7 +726,7 @@
    "company": "Zebra Technologies (London)",
    "ats": "workday",
    "slug": "zebra|wd501|Zebra_careers",
-   "status": "ok: 100 jobs, 0 kept"
+   "status": "ok: 200 jobs, 0 kept"
   },
   {
    "company": "44pixels",
@@ -806,7 +804,7 @@
    "company": "DeepAlert",
    "ats": "page",
    "slug": "https://www.deepalert.ai/careers/",
-   "status": "board not reachable {\"https://www.deepalert.ai/careers/\": 404}"
+   "status": "ok: 0 jobs, 0 kept"
   },
   {
    "company": "Doubleword",
@@ -926,7 +924,7 @@
    "company": "Snap Inc. (London)",
    "ats": "page",
    "slug": "https://careers.snap.com/jobs?lang=en-US",
-   "status": "ok: 117 jobs, 16 kept"
+   "status": "ok: 116 jobs, 15 kept"
   },
   {
    "company": "Solvo.ai",
