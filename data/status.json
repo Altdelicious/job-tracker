@@ -1,13 +1,16 @@
 {
- "lastRun": "2026-12-27T07:20:24+00:00",
+ "lastRun": "2026-12-28T08:16:21+00:00",
  "boardsTotal": 157,
- "boardsOk": 151,
+ "boardsOk": 148,
  "boardsFailed": [
+  "American Express Global Business Travel",
   "Boltz",
   "Fractile",
   "Healx",
   "Speechmatics",
+  "Zebra Technologies (London)",
   "Arthos",
+  "DeepAlert",
   "Stateful Robotics"
  ],
  "jobsActive": 369,
@@ -48,7 +51,7 @@
    "company": "American Express Global Business Travel",
    "ats": "workday",
    "slug": "travelhrportal|wd1|Jobs",
-   "status": "ok: 140 jobs, 0 kept"
+   "status": "board not reachable {}"
   },
   {
    "company": "Anam",
@@ -66,7 +69,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "slug": "anthropic",
-   "status": "ok: 738 jobs, 12 kept"
+   "status": "ok: 737 jobs, 12 kept"
   },
   {
    "company": "Apollo Research",
@@ -222,7 +225,7 @@
    "company": "ElevenLabs",
    "ats": "ashby",
    "slug": "elevenlabs",
-   "status": "ok: 66 jobs, 3 kept"
+   "status": "ok: 63 jobs, 3 kept"
   },
   {
    "company": "Encord",
@@ -414,7 +417,7 @@
    "company": "Mimica",
    "ats": "ashby",
    "slug": "mimica",
-   "status": "ok: 27 jobs, 4 kept"
+   "status": "ok: 26 jobs, 4 kept"
   },
   {
    "company": "Mind Foundry",
@@ -474,7 +477,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "slug": "openai",
-   "status": "ok: 878 jobs, 9 kept"
+   "status": "ok: 877 jobs, 9 kept"
   },
   {
    "company": "Orbital Industries",
@@ -726,7 +729,7 @@
    "company": "Zebra Technologies (London)",
    "ats": "workday",
    "slug": "zebra|wd501|Zebra_careers",
-   "status": "ok: 200 jobs, 0 kept"
+   "status": "board not reachable {}"
   },
   {
    "company": "44pixels",
@@ -804,7 +807,7 @@
    "company": "DeepAlert",
    "ats": "page",
    "slug": "https://www.deepalert.ai/careers/",
-   "status": "ok: 0 jobs, 0 kept"
+   "status": "board not reachable {\"https://www.deepalert.ai/careers/\": 404}"
   },
   {
    "company": "Doubleword",
