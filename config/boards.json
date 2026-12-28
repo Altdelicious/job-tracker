@@ -310,6 +310,18 @@
    "ukJobsAtDiscovery": 8
   },
   {
+   "company": "CardiaTec",
+   "ats": "page",
+   "slug": "https://cardiatec.ai/careers",
+   "type": "startup",
+   "fit": "H",
+   "city": "Cambridge",
+   "confidence": "high",
+   "enabled": true,
+   "source": "site",
+   "via": "https://cardiatec.ai/careers"
+  },
+  {
    "company": "Caristo Diagnostics",
    "ats": "bamboohr",
    "slug": "caristo",
@@ -356,6 +368,18 @@
    "enabled": true,
    "source": "site",
    "via": "https://homehealthcareconnected.co.uk/jobs"
+  },
+  {
+   "company": "Charm Therapeutics",
+   "ats": "page",
+   "slug": "https://charmtx.com/careers",
+   "type": "startup",
+   "fit": "H",
+   "city": "London",
+   "confidence": "high",
+   "enabled": true,
+   "source": "site",
+   "via": "https://charmtx.com/careers"
   },
   {
    "company": "Chemify",
@@ -478,14 +502,14 @@
   {
    "company": "DeepAlert",
    "ats": "page",
-   "slug": "https://www.deepalert.ai/careers/",
+   "slug": "https://www.deepalert.ai/careers",
    "type": "startup",
    "fit": "H",
    "city": "London",
    "confidence": "high",
    "enabled": true,
    "source": "site",
-   "via": "https://www.deepalert.ai/careers/"
+   "via": "https://www.deepalert.ai/careers"
   },
   {
    "company": "Dex",

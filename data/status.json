@@ -1,16 +1,14 @@
 {
- "lastRun": "2026-12-28T08:16:21+00:00",
- "boardsTotal": 157,
- "boardsOk": 148,
+ "lastRun": "2026-12-28T15:08:39+00:00",
+ "boardsTotal": 159,
+ "boardsOk": 152,
  "boardsFailed": [
   "American Express Global Business Travel",
   "Boltz",
   "Fractile",
   "Healx",
   "Speechmatics",
-  "Zebra Technologies (London)",
   "Arthos",
-  "DeepAlert",
   "Stateful Robotics"
  ],
  "jobsActive": 369,
@@ -20,7 +18,7 @@
   "cam.ac.uk: 96 vacancies scanned",
   "Adzuna: skipped (no API key set)",
   "Hacker News: 14 UK roles kept",
-  "Amazon: 47 scanned, 14 kept"
+  "Amazon: 48 scanned, 14 kept"
  ],
  "boards": [
   {
@@ -39,7 +37,7 @@
    "company": "Agon",
    "ats": "ashby",
    "slug": "agon",
-   "status": "ok: 5 jobs, 2 kept"
+   "status": "ok: 4 jobs, 2 kept"
   },
   {
    "company": "algo1",
@@ -249,7 +247,7 @@
    "company": "Flo Health",
    "ats": "greenhouse",
    "slug": "flohealth",
-   "status": "ok: 35 jobs, 3 kept"
+   "status": "ok: 34 jobs, 3 kept"
   },
   {
    "company": "FluidStack",
@@ -297,7 +295,7 @@
    "company": "Helsing",
    "ats": "greenhouse",
    "slug": "helsing",
-   "status": "ok: 153 jobs, 8 kept"
+   "status": "ok: 150 jobs, 8 kept"
   },
   {
    "company": "Hiverge",
@@ -357,7 +355,7 @@
    "company": "Kraken",
    "ats": "ashby",
    "slug": "krakentech",
-   "status": "ok: 41 jobs, 0 kept"
+   "status": "ok: 42 jobs, 0 kept"
   },
   {
    "company": "Latent Labs",
@@ -429,7 +427,7 @@
    "company": "Mistral AI",
    "ats": "ashby",
    "slug": "mistral.ai",
-   "status": "ok: 289 jobs, 34 kept"
+   "status": "ok: 290 jobs, 34 kept"
   },
   {
    "company": "Multiverse",
@@ -609,7 +607,7 @@
    "company": "Sona",
    "ats": "ashby",
    "slug": "sona",
-   "status": "ok: 13 jobs, 0 kept"
+   "status": "ok: 14 jobs, 0 kept"
   },
   {
    "company": "SpAItial",
@@ -711,7 +709,7 @@
    "company": "Via (London)",
    "ats": "greenhouse",
    "slug": "via",
-   "status": "ok: 191 jobs, 1 kept"
+   "status": "ok: 192 jobs, 1 kept"
   },
   {
    "company": "Wayve",
@@ -729,7 +727,7 @@
    "company": "Zebra Technologies (London)",
    "ats": "workday",
    "slug": "zebra|wd501|Zebra_careers",
-   "status": "board not reachable {}"
+   "status": "ok: 200 jobs, 0 kept"
   },
   {
    "company": "44pixels",
@@ -768,6 +766,12 @@
    "status": "ok: 45 jobs, 11 kept"
   },
   {
+   "company": "CardiaTec",
+   "ats": "page",
+   "slug": "https://cardiatec.ai/careers",
+   "status": "ok: 0 jobs, 0 kept"
+  },
+  {
    "company": "Cattle Eye",
    "ats": "page",
    "slug": "https://cattleeye.com/en-gb/who-we-are/careers",
@@ -783,6 +787,12 @@
    "company": "Cera",
    "ats": "page",
    "slug": "https://homehealthcareconnected.co.uk/jobs",
+   "status": "ok: 0 jobs, 0 kept"
+  },
+  {
+   "company": "Charm Therapeutics",
+   "ats": "page",
+   "slug": "https://charmtx.com/careers",
    "status": "ok: 0 jobs, 0 kept"
   },
   {
@@ -806,8 +816,8 @@
   {
    "company": "DeepAlert",
    "ats": "page",
-   "slug": "https://www.deepalert.ai/careers/",
-   "status": "board not reachable {\"https://www.deepalert.ai/careers/\": 404}"
+   "slug": "https://www.deepalert.ai/careers",
+   "status": "ok: 0 jobs, 0 kept"
   },
   {
    "company": "Doubleword",
@@ -927,7 +937,7 @@
    "company": "Snap Inc. (London)",
    "ats": "page",
    "slug": "https://careers.snap.com/jobs?lang=en-US",
-   "status": "ok: 116 jobs, 15 kept"
+   "status": "ok: 118 jobs, 15 kept"
   },
   {
    "company": "Solvo.ai",
