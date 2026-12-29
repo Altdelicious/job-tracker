@@ -1,24 +1,26 @@
 {
- "lastRun": "2026-12-28T15:08:39+00:00",
+ "lastRun": "2026-12-29T08:24:28+00:00",
  "boardsTotal": 159,
- "boardsOk": 152,
+ "boardsOk": 150,
  "boardsFailed": [
   "American Express Global Business Travel",
-  "Boltz",
   "Fractile",
   "Healx",
   "Speechmatics",
   "Arthos",
+  "CardiaTec",
+  "Charm Therapeutics",
+  "DeepAlert",
   "Stateful Robotics"
  ],
- "jobsActive": 369,
- "newThisRun": 0,
+ "jobsActive": 373,
+ "newThisRun": 4,
  "notes": [
   "jobs.ac.uk: 329 results scanned",
   "cam.ac.uk: 96 vacancies scanned",
   "Adzuna: skipped (no API key set)",
   "Hacker News: 14 UK roles kept",
-  "Amazon: 48 scanned, 14 kept"
+  "Amazon: 51 scanned, 17 kept"
  ],
  "boards": [
   {
@@ -79,7 +81,7 @@
    "company": "Applied AGI",
    "ats": "ashby",
    "slug": "applied",
-   "status": "ok: 239 jobs, 3 kept"
+   "status": "ok: 234 jobs, 3 kept"
   },
   {
    "company": "Archer",
@@ -103,7 +105,7 @@
    "company": "Atlas",
    "ats": "ashby",
    "slug": "atlas",
-   "status": "ok: 9 jobs, 0 kept"
+   "status": "ok: 8 jobs, 0 kept"
   },
   {
    "company": "Augur",
@@ -121,7 +123,7 @@
    "company": "Boltz",
    "ats": "gem",
    "slug": "boltz",
-   "status": "board not reachable {\"https://api.gem.com/job_board/v0/boltz/job_posts/\": 503}"
+   "status": "ok: 0 jobs, 0 kept"
   },
   {
    "company": "Brainomix",
@@ -193,7 +195,7 @@
    "company": "Dex",
    "ats": "ashby",
    "slug": "dex",
-   "status": "ok: 9 jobs, 0 kept"
+   "status": "ok: 8 jobs, 0 kept"
   },
   {
    "company": "Dexory",
@@ -223,7 +225,7 @@
    "company": "ElevenLabs",
    "ats": "ashby",
    "slug": "elevenlabs",
-   "status": "ok: 63 jobs, 3 kept"
+   "status": "ok: 65 jobs, 3 kept"
   },
   {
    "company": "Encord",
@@ -355,7 +357,7 @@
    "company": "Kraken",
    "ats": "ashby",
    "slug": "krakentech",
-   "status": "ok: 42 jobs, 0 kept"
+   "status": "ok: 41 jobs, 0 kept"
   },
   {
    "company": "Latent Labs",
@@ -373,7 +375,7 @@
    "company": "Lighthouse",
    "ats": "greenhouse",
    "slug": "lighthouse",
-   "status": "ok: 21 jobs, 0 kept"
+   "status": "ok: 25 jobs, 0 kept"
   },
   {
    "company": "Lindus Health",
@@ -415,7 +417,7 @@
    "company": "Mimica",
    "ats": "ashby",
    "slug": "mimica",
-   "status": "ok: 26 jobs, 4 kept"
+   "status": "ok: 25 jobs, 4 kept"
   },
   {
    "company": "Mind Foundry",
@@ -427,7 +429,7 @@
    "company": "Mistral AI",
    "ats": "ashby",
    "slug": "mistral.ai",
-   "status": "ok: 290 jobs, 34 kept"
+   "status": "ok: 289 jobs, 34 kept"
   },
   {
    "company": "Multiverse",
@@ -475,7 +477,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "slug": "openai",
-   "status": "ok: 877 jobs, 9 kept"
+   "status": "ok: 874 jobs, 9 kept"
   },
   {
    "company": "Orbital Industries",
@@ -769,7 +771,7 @@
    "company": "CardiaTec",
    "ats": "page",
    "slug": "https://cardiatec.ai/careers",
-   "status": "ok: 0 jobs, 0 kept"
+   "status": "board not reachable {\"https://cardiatec.ai/careers\": 404}"
   },
   {
    "company": "Cattle Eye",
@@ -793,7 +795,7 @@
    "company": "Charm Therapeutics",
    "ats": "page",
    "slug": "https://charmtx.com/careers",
-   "status": "ok: 0 jobs, 0 kept"
+   "status": "board not reachable {\"https://charmtx.com/careers\": 404}"
   },
   {
    "company": "Chemify",
@@ -817,7 +819,7 @@
    "company": "DeepAlert",
    "ats": "page",
    "slug": "https://www.deepalert.ai/careers",
-   "status": "ok: 0 jobs, 0 kept"
+   "status": "board not reachable {\"https://www.deepalert.ai/careers\": 404}"
   },
   {
    "company": "Doubleword",
@@ -937,7 +939,7 @@
    "company": "Snap Inc. (London)",
    "ats": "page",
    "slug": "https://careers.snap.com/jobs?lang=en-US",
-   "status": "ok: 118 jobs, 15 kept"
+   "status": "ok: 119 jobs, 16 kept"
   },
   {
    "company": "Solvo.ai",
