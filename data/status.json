@@ -1,13 +1,12 @@
 {
- "lastRun": "2026-12-31T07:59:46+00:00",
+ "lastRun": "2027-01-01T08:29:36+00:00",
  "boardsTotal": 159,
- "boardsOk": 149,
+ "boardsOk": 150,
  "boardsFailed": [
   "American Express Global Business Travel",
   "Fractile",
   "Healx",
   "Speechmatics",
-  "Zebra Technologies (London)",
   "Arthos",
   "CardiaTec",
   "Charm Therapeutics",
@@ -17,8 +16,8 @@
  "jobsActive": 365,
  "newThisRun": 0,
  "notes": [
-  "jobs.ac.uk: 328 results scanned",
-  "cam.ac.uk: 91 vacancies scanned",
+  "jobs.ac.uk: 325 results scanned",
+  "cam.ac.uk: 87 vacancies scanned",
   "Adzuna: skipped (no API key set)",
   "Hacker News: 14 UK roles kept",
   "Amazon: 50 scanned, 16 kept"
@@ -70,7 +69,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "slug": "anthropic",
-   "status": "ok: 735 jobs, 12 kept"
+   "status": "ok: 736 jobs, 12 kept"
   },
   {
    "company": "Apollo Research",
@@ -226,7 +225,7 @@
    "company": "ElevenLabs",
    "ats": "ashby",
    "slug": "elevenlabs",
-   "status": "ok: 66 jobs, 3 kept"
+   "status": "ok: 63 jobs, 3 kept"
   },
   {
    "company": "Encord",
@@ -316,7 +315,7 @@
    "company": "Improbable",
    "ats": "ashby",
    "slug": "improbable",
-   "status": "ok: 4 jobs, 0 kept"
+   "status": "ok: 1 jobs, 0 kept"
   },
   {
    "company": "Ineffable Intelligence",
@@ -430,7 +429,7 @@
    "company": "Mistral AI",
    "ats": "ashby",
    "slug": "mistral.ai",
-   "status": "ok: 290 jobs, 34 kept"
+   "status": "ok: 293 jobs, 34 kept"
   },
   {
    "company": "Multiverse",
@@ -454,7 +453,7 @@
    "company": "Nous",
    "ats": "ashby",
    "slug": "nous",
-   "status": "ok: 13 jobs, 0 kept"
+   "status": "ok: 15 jobs, 0 kept"
   },
   {
    "company": "Occam Industries",
@@ -634,7 +633,7 @@
    "company": "Swap",
    "ats": "ashby",
    "slug": "swap",
-   "status": "ok: 16 jobs, 0 kept"
+   "status": "ok: 15 jobs, 0 kept"
   },
   {
    "company": "Synthesia",
@@ -646,7 +645,7 @@
    "company": "Tem",
    "ats": "ashby",
    "slug": "tem",
-   "status": "ok: 20 jobs, 0 kept"
+   "status": "ok: 22 jobs, 0 kept"
   },
   {
    "company": "Theia Insights",
@@ -694,7 +693,7 @@
    "company": "Ultralytics",
    "ats": "ashby",
    "slug": "ultralytics",
-   "status": "ok: 19 jobs, 0 kept"
+   "status": "ok: 18 jobs, 0 kept"
   },
   {
    "company": "Unitary",
@@ -730,7 +729,7 @@
    "company": "Zebra Technologies (London)",
    "ats": "workday",
    "slug": "zebra|wd501|Zebra_careers",
-   "status": "board not reachable {}"
+   "status": "ok: 60 jobs, 0 kept"
   },
   {
    "company": "44pixels",
@@ -940,7 +939,7 @@
    "company": "Snap Inc. (London)",
    "ats": "page",
    "slug": "https://careers.snap.com/jobs?lang=en-US",
-   "status": "ok: 115 jobs, 15 kept"
+   "status": "ok: 114 jobs, 15 kept"
   },
   {
    "company": "Solvo.ai",
