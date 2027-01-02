@@ -1,12 +1,13 @@
 {
- "lastRun": "2027-01-01T08:29:36+00:00",
+ "lastRun": "2027-01-02T07:49:00+00:00",
  "boardsTotal": 159,
- "boardsOk": 150,
+ "boardsOk": 149,
  "boardsFailed": [
   "American Express Global Business Travel",
   "Fractile",
   "Healx",
   "Speechmatics",
+  "Zebra Technologies (London)",
   "Arthos",
   "CardiaTec",
   "Charm Therapeutics",
@@ -16,7 +17,7 @@
  "jobsActive": 365,
  "newThisRun": 0,
  "notes": [
-  "jobs.ac.uk: 325 results scanned",
+  "jobs.ac.uk: 324 results scanned",
   "cam.ac.uk: 87 vacancies scanned",
   "Adzuna: skipped (no API key set)",
   "Hacker News: 14 UK roles kept",
@@ -69,7 +70,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "slug": "anthropic",
-   "status": "ok: 736 jobs, 12 kept"
+   "status": "ok: 737 jobs, 12 kept"
   },
   {
    "company": "Apollo Research",
@@ -177,7 +178,7 @@
    "company": "Coral",
    "ats": "ashby",
    "slug": "coralai",
-   "status": "ok: 9 jobs, 0 kept"
+   "status": "ok: 8 jobs, 0 kept"
   },
   {
    "company": "CuspAI",
@@ -309,7 +310,7 @@
    "company": "Humanoid",
    "ats": "ashby",
    "slug": "humanoid",
-   "status": "ok: 80 jobs, 13 kept"
+   "status": "ok: 81 jobs, 13 kept"
   },
   {
    "company": "Improbable",
@@ -729,7 +730,7 @@
    "company": "Zebra Technologies (London)",
    "ats": "workday",
    "slug": "zebra|wd501|Zebra_careers",
-   "status": "ok: 60 jobs, 0 kept"
+   "status": "board not reachable {}"
   },
   {
    "company": "44pixels",
